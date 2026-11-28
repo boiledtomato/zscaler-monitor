@@ -1,14 +1,14 @@
 {
   "zia_release_notes": {
-    "hash": "9bef62b29515e9ff45e8a0dc59f811f91b59fb62753f5aba8811836fee7839c9",
-    "last_checked": "2026-11-27T23:15:04.920911+00:00",
-    "last_updated": "2026-11-27T23:15:04.920929+00:00",
+    "hash": "71e9d3426637a7aed067eeeef10bc56d6059f368de0bde8f0e73824843bad448",
+    "last_checked": "2026-11-28T23:16:12.099959+00:00",
+    "last_updated": "2026-11-28T23:16:12.099973+00:00",
     "initialized": true
   },
   "zpa_release_notes": {
-    "hash": "a625e24932907a0cf68cb72aabc53325f5fee0b9143d9e632c48e8d21565f906",
-    "last_checked": "2026-11-27T23:15:22.440759+00:00",
-    "last_updated": "2026-11-27T23:15:22.440781+00:00",
+    "hash": "32bedb271ded6ef5c9227ca9723bbc0a3843116847eb93cad1b4d5f9a9794e84",
+    "last_checked": "2026-11-28T23:16:29.566641+00:00",
+    "last_updated": "2026-11-28T23:16:29.566654+00:00",
     "initialized": true
   },
   "zdx_release_notes": {

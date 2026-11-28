@@ -1,13 +1,13 @@
 # ZIA リリースノート
 
-> 最終更新: 2026-11-27 23:14 UTC  
+> 最終更新: 2026-11-28 23:15 UTC  
 > ソース: https://help.zscaler.com/zia/release-notes
 
 ---
 
 # ZIA リリースノート ページ一覧 (sitemap)
 
-- 2026-11-24T11:56Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+- 2026-11-26T23:04Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
 - 2026-11-16T22:15Z | https://help.zscaler.com/zia/release-upgrade-summary-2022
 - 2026-11-04T02:03Z | https://help.zscaler.com/zia/release-upgrade-summary-2023
 - 2026-11-04T02:03Z | https://help.zscaler.com/zia/release-upgrade-summary-2021
@@ -18,7 +18,7 @@
 - 2026-10-26T09:35Z | https://help.zscaler.com/zia/zscaler-endpoint-dlp-release-summary-2026
 
 ## https://help.zscaler.com/zia/release-upgrade-summary-2026
-最終更新: 2026-11-24T11:56Z
+最終更新: 2026-11-26T23:04Z
 
 
 ## https://help.zscaler.com/zia/release-upgrade-summary-2022

@@ -1,6 +1,37 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-11-28 23:16 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2021
+- ## https://help.zscaler.com/zpa/network-connector-release-summary-2026
+**追加内容（抜粋）:**
+> - 2026-11-27T01:30Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> - 2026-11-26T22:30Z | https://help.zscaler.com/zpa/release-upgrade-summary-2021
+> - 2026-11-26T17:30Z | https://help.zscaler.com/zpa/network-connector-release-summary-2026
+> 最終更新: 2026-11-27T01:30Z
+> 最終更新: 2026-11-26T22:30Z
+> ...他 1 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-27 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-11-28 23:15 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-11-26T23:04Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-11-26T23:04Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-27 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-11-27 23:15 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
