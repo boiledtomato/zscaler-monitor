@@ -1,32 +1,32 @@
 {
   "zia_release_notes": {
-    "hash": "71e9d3426637a7aed067eeeef10bc56d6059f368de0bde8f0e73824843bad448",
-    "last_checked": "2026-11-28T23:16:12.099959+00:00",
-    "last_updated": "2026-11-28T23:16:12.099973+00:00",
+    "hash": "b721740162292dc94b053d83ee63699f8537382bd4944c13499dff1545110b73",
+    "last_checked": "2026-11-29T23:16:20.783024+00:00",
+    "last_updated": "2026-11-29T23:16:20.783024+00:00",
     "initialized": true
   },
   "zpa_release_notes": {
-    "hash": "32bedb271ded6ef5c9227ca9723bbc0a3843116847eb93cad1b4d5f9a9794e84",
-    "last_checked": "2026-11-28T23:16:29.566641+00:00",
-    "last_updated": "2026-11-28T23:16:29.566654+00:00",
+    "hash": "6b2381347b3a0a4e9b5598cb9b002732081b70af04368c4da7d9c861b5aa0acc",
+    "last_checked": "2026-11-29T23:16:20.783024+00:00",
+    "last_updated": "2026-11-29T23:16:20.783024+00:00",
     "initialized": true
   },
   "zdx_release_notes": {
-    "hash": "0e503994e779f8fa5f88835b14adbe04a70bc2bac4ab446cd98117a4a6a03a05",
-    "last_checked": "2026-11-27T23:15:39.827244+00:00",
-    "last_updated": "2026-11-27T23:15:39.827262+00:00",
+    "hash": "97d1ee8a0f96f834881f37cea04482df4e4b6751d1222f59991ce005fd5dd9d9",
+    "last_checked": "2026-11-29T23:16:20.783024+00:00",
+    "last_updated": "2026-11-29T23:16:20.783024+00:00",
     "initialized": true
   },
   "security_advisories": {
-    "hash": "845806f25c75ba0d8364a6a81a2820ec288b8c4c165afa7f3b316bebd2d066ff",
-    "last_checked": "2026-11-27T23:15:56.424755+00:00",
-    "last_updated": "2026-11-27T23:15:56.424773+00:00",
+    "hash": "a1b9ac1a3e4bc5e2568a7742c1525bdbc69323d68d9502bc56d3710512ea508b",
+    "last_checked": "2026-11-29T23:16:20.783024+00:00",
+    "last_updated": "2026-11-29T23:16:20.783024+00:00",
     "initialized": true
   },
   "product_updates": {
     "hash": "f22c3d3756b37a35a7f8d68ac6726a50afc4de2f7724be7830591c99e30819bf",
-    "last_checked": "2026-11-26T23:19:49.272932+00:00",
-    "last_updated": "2026-11-25T23:14:40.939447+00:00",
+    "last_checked": "2026-11-29T23:16:20.783024+00:00",
+    "last_updated": "2026-11-29T23:16:20.783024+00:00",
     "initialized": true
   }
 }

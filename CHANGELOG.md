@@ -1,6 +1,79 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-11-29 23:14 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- # Zscaler Trust - Incidents/Advisories RSS
+**追加内容（抜粋）:**
+> - pub: Fri, 27 Nov 2026 11:45:40 GMT
+> - status: Upcoming cat: Scheduled maintenance
+> - url: https://trust.zscaler.com/zscaler.net/posts/32936
+> - impact:
+> - pub: Thu, 26 Nov 2026 00:00:00 GMT
+> ...他 25 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-27 23:15 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-11-29 23:14 UTC — ZDX リリースノート
+
+ソース: [https://help.zscaler.com/zdx/release-notes](https://help.zscaler.com/zdx/release-notes)
+**更新セクション:**
+- # ZDX release notes pages (sitemap)
+**追加内容（抜粋）:**
+> lastmod: 2026-11-25T19:45Z
+> lastmod: 2026-11-25T04:55Z
+> lastmod: 2026-09-30T13:02Z
+> lastmod: 2023-04-04T07:06Z
+> lastmod: 2022-03-14T09:52Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-27 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zdx/release-notes~~
+> ~~---~~
+
+---
+## 2026-11-29 23:14 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- # ZPA release notes pages (sitemap)
+- ## https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2020
+**追加内容（抜粋）:**
+> - 2026-11-28T12:25Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> - 2026-11-28T08:00Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
+> - 2026-11-28T08:00Z | https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
+> - 2026-11-28T08:00Z | https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+> - 2026-11-27T17:50Z | https://help.zscaler.com/zpa/release-upgrade-summary-2020
+> ...他 5 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-28 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-11-29 23:14 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**更新セクション:**
+- # ZIA release notes pages (sitemap)
+**追加内容（抜粋）:**
+> - 2026-11-28T12:25Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> lastmod: 2026-11-28T12:25Z
+> lastmod: 2026-11-16T22:15Z
+> lastmod: 2026-11-04T02:03Z
+> lastmod: 2026-11-04T02:03Z
+> ...他 1 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-28 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-11-28 23:16 UTC — ZPA リリースノート
 
 ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
