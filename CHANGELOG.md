@@ -1,6 +1,88 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-11-30 23:15 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- # Zscaler Trust - インシデント/アドバイザリ RSS
+- ## China Premium Access Plus Shanghai Datacenter (Shanghai VI) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- ## China Premium Access Plus Beijing Datacenter (Beijing IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- ## Frankfurt VI (FRA6 Datacenter Network Maintenance - zscaler.net
+- ## Chicago II Datacenter Scheduled Maintenance - IPv6 Enablement - zscaler.net
+**追加内容（抜粋）:**
+> - 公開: Mon, 30 Nov 2026 18:31:42 GMT
+> - ステータス: Upcoming  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscaler.net/posts/32956
+> - 影響:
+> Shanghai VI DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-10 16:00:00 UTC End Time: 2026-12-10 19:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-11 00:00 - 2026-12-11 03:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be obse
+> ...他 25 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-29 23:14 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-11-30 23:15 UTC — ZDX リリースノート
+
+ソース: [https://help.zscaler.com/zdx/release-notes](https://help.zscaler.com/zdx/release-notes)
+**更新セクション:**
+- # ZDX リリースノート ページ一覧 (sitemap)
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2026
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2025
+**追加内容（抜粋）:**
+> - 2026-11-28T18:05Z | https://help.zscaler.com/zdx/release-upgrade-summary-2026
+> 最終更新: 2026-11-28T18:05Z
+> 最終更新: 2026-11-25T19:45Z
+> 最終更新: 2026-09-30T13:02Z
+> 最終更新: 2023-04-04T07:06Z
+> ...他 1 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-29 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zdx/release-notes~~
+> ~~---~~
+
+---
+## 2026-11-30 23:15 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- # ZPA リリースノート ページ一覧 (sitemap)
+- ## https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
+- ## https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+- ## https://help.zscaler.com/zpa/network-connector-release-summary-2026
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+**追加内容（抜粋）:**
+> - 2026-11-29T01:00Z | https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
+> - 2026-11-29T01:00Z | https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+> - 2026-11-29T00:55Z | https://help.zscaler.com/zpa/network-connector-release-summary-2026
+> - 2026-11-28T22:45Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
+> 最終更新: 2026-11-29T01:00Z
+> ...他 4 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-29 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-11-30 23:14 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**更新セクション:**
+- # ZIA リリースノート ページ一覧 (sitemap)
+**追加内容（抜粋）:**
+> - 2026-11-29T05:15Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-11-29T05:15Z
+> 最終更新: 2026-11-16T22:15Z
+> 最終更新: 2026-11-04T02:03Z
+> 最終更新: 2026-11-04T02:03Z
+> ...他 1 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-29 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-11-29 23:14 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
