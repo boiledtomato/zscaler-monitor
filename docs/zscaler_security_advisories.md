@@ -1,25 +1,35 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-11-30 23:15 UTC  
+> 最終更新: 2026-12-01 23:15 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
 
-## China Premium Access Plus Shanghai Datacenter (Shanghai VI) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Mon, 30 Nov 2026 18:31:42 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32956
+## Reminder Notification for Upcoming New DCs and Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- 公開: Tue, 01 Dec 2026 00:32:32 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/32961
 - 影響: 
 
-Shanghai VI DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-10 16:00:00 UTC End Time: 2026-12-10 19:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-11 00:00 - 2026-12-11 03:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be obse
+Dear Customer,&nbsp; In accordance with the&nbsp; Zscaler Service Continuity Policy and as previously announced via&nbsp; email notification and&nbsp; Trust&nbsp; on October 15,&nbsp;&nbsp;2026, we would like to remind you of the upcoming New DCs and expansions at the locations listed below. These would be available anytime on or after December 14, 2026. Please update your firewall policy rules and any upstream access lists to allow the new IP address ranges to avoid any service disruption. Regi
 
 ---
 
-## China Premium Access Plus Beijing Datacenter (Beijing IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+## China Premium Access Shanghai Datacenter (Shanghai VI) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- 公開: Mon, 30 Nov 2026 18:31:42 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/32956
+- 影響: 
+
+Shanghai VI DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-01 13:00:00 UTC End Time: 2026-12-01 15:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-01 21:00 - 2026-12-01 23:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be obse
+
+---
+
+## China Premium Access Beijing Datacenter (Beijing IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
 - 公開: Mon, 30 Nov 2026 18:29:15 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/32951
 - 影響: 
 
@@ -29,17 +39,17 @@ Beijing IV DC network providers have advised emergency maintenance work as below
 
 ## Frankfurt VI (FRA6 Datacenter Network Maintenance - zscaler.net
 - 公開: Mon, 30 Nov 2026 18:21:17 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/32946
 - 影響: 
 
-Zscaler will be performing hardware maintenance in the Fankfurt VI (FRA6) Datacenter. Maintenance window, Start: 2026-12-01 20:00 CET End: 2026-12-01 22:00 CET (i.e. 2026-12-03 19:00 - 21:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+Zscaler will be performing hardware maintenance in the Fankfurt VI (FRA6) Datacenter. Maintenance window, Start: 2026-12-01 20:00 CET End: 2026-12-01 22:00 CET (i.e. 2026-12-03 19:00 - 21:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed. Update - Tue, 01 Dec 2026 21:46:17 UTC This activity has been completed. Please contact Zscaler Support if you have additional ques
 
 ---
 
 ## Chicago II Datacenter Scheduled Maintenance - IPv6 Enablement - zscaler.net
 - 公開: Mon, 30 Nov 2026 17:52:15 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Postponed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/32941
 - 影響: 
 
@@ -79,7 +89,7 @@ Zscaler is currently investigating reports of issues with its zscalerthree.net C
 
 ## Singapore V Datacenter Scheduled Maintenance - IPv6 Enablement - zscaler.net
 - 公開: Wed, 25 Nov 2026 21:06:07 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Postponed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/32921
 - 影響: 
 
@@ -89,7 +99,7 @@ Zscaler will enable IPv6 for VPN and UVPN services at the Singapore V (SIN5) Dat
 
 ## Chennai III Datacenter Scheduled Maintenance - IPv6 Enablement - zscaler.net
 - 公開: Wed, 25 Nov 2026 19:51:45 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Postponed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/32916
 - 影響: 
 
@@ -194,15 +204,5 @@ Zscaler is aware of&nbsp; CVE-2026-123007 ,&nbsp; CVE-2026-123633 ,&nbsp; CVE-20
 - 影響: 
 
 The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance for SYD DCs by Four hours. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. Update - Fri, 20 Nov 2026 16:46:39 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
-
----
-
-## Administration UI Issue - zscaler.net
-- 公開: Fri, 20 Nov 2026 12:16:12 GMT
-- ステータス: Resolved  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscaler.net/posts/32831
-- 影響: Customers will be unable to make Admin UI-related changes while the Admin UI is temporarily set to Read-Only Mode as part of the mitigation.
-
-We are investigating an issue with the administration UI on our zscaler.net Cloud. As a precautionary measure, the Admin UI will be temporarily set to Read Only Mode while we implement mitigation steps.We will provide further updates as soon as they are available. For more information, please check our FAQ. If you need further assistance, contact Zscaler Support with reference to this incident. Status changes will be updated here when available. Root Cause: Weblog lag Latest Update - Fri, 20 Nov
 
 ---

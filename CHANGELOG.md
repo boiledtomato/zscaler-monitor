@@ -1,6 +1,55 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-01 23:15 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Reminder Notification for Upcoming New DCs and Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- ## China Premium Access Shanghai Datacenter (Shanghai VI) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- ## China Premium Access Beijing Datacenter (Beijing IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+**追加内容（抜粋）:**
+> - 公開: Tue, 01 Dec 2026 00:32:32 GMT
+> - ステータス: Completed  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscaler.net/posts/32961
+> - 影響:
+> Dear Customer,&nbsp; In accordance with the&nbsp; Zscaler Service Continuity Policy and as previously announced via&nbsp; email notification and&nbsp; Trust&nbsp; on October 15,&nbsp;&nbsp;2026, we would like to remind you of the upcoming New DCs and expansions at the locations listed below. These would be available anytime on or after December 14, 2026. Please update your firewall policy rules and any upstream access lists to allow the new IP address ranges to avoid any service disruption. Regi
+> ...他 10 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-30 23:15 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-01 23:15 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/app-connector-release-summary-2026
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+**追加内容（抜粋）:**
+> - 2026-11-30T14:53Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
+> - 2026-11-30T14:07Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> 最終更新: 2026-11-30T14:53Z
+> 最終更新: 2026-11-30T14:07Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-30 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-01 23:15 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-11-30T14:05Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-11-30T14:05Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-30 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-11-30 23:15 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
