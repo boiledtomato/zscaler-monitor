@@ -1,6 +1,72 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-02 23:17 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Scheduled Maintenance Extended for Chicago, New York III Datacenters - zscalerthree.net
+- ## Zero Trust Branch EMEA Region Cloud Upgrade and Maintenance - ztb-euc-m1
+- ## Urgent Maintenance - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- ## ZTB-IN-M1 Cloud Maintenance - ztb-in-m1
+- ## ZPA Authentication Issue - zpatwo.net
+- ## Amsterdam II and Zurich I Data Center Issue - zscalertwo.net, zscalerthree.net
+**追加内容（抜粋）:**
+> - 公開: Wed, 02 Dec 2026 08:10:07 GMT
+> - ステータス: Completed  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscalerthree.net/posts/32996
+> - 影響:
+> The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance for Chicago, New York III datacenters by 3 hours. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. Update - Wed, 02 Dec 2026 09:49:38 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
+> ...他 25 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-01 23:15 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-02 23:16 UTC — ZDX リリースノート
+
+ソース: [https://help.zscaler.com/zdx/release-notes](https://help.zscaler.com/zdx/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2025
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-01T14:19Z | https://help.zscaler.com/zdx/release-upgrade-summary-2025
+> - 2026-12-01T14:06Z | https://help.zscaler.com/zdx/release-upgrade-summary-2026
+> 最終更新: 2026-12-01T14:19Z
+> 最終更新: 2026-12-01T14:06Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-11-30 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zdx/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-02 23:16 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-01T15:38Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> 最終更新: 2026-12-01T15:38Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-01 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-02 23:16 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-01T10:58Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-12-01T10:58Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-01 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-01 23:15 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)

@@ -1,11 +1,71 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-01 23:15 UTC  
+> 最終更新: 2026-12-02 23:17 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## Scheduled Maintenance Extended for Chicago, New York III Datacenters - zscalerthree.net
+- 公開: Wed, 02 Dec 2026 08:10:07 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscalerthree.net/posts/32996
+- 影響: 
+
+The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance for Chicago, New York III datacenters by 3 hours. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. Update - Wed, 02 Dec 2026 09:49:38 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
+
+---
+
+## Zero Trust Branch EMEA Region Cloud Upgrade and Maintenance - ztb-euc-m1
+- 公開: Wed, 02 Dec 2026 06:18:14 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/ztb-euc-m1/posts/32991
+- 影響: 
+
+Zscaler will be performing cloud maintenance activity for ZTB-EUC-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; &nbsp; Thu, 03 Dec 2026 02:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and 
+
+---
+
+## Urgent Maintenance - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- 公開: Wed, 02 Dec 2026 06:14:36 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/32981
+- 影響: 
+
+The Zscaler Site Reliability Engineering team will be performing an urgent maintenance during which access to the Zscaler Management Portal for Partners and ZDX Admin Portal might not be available. This maintenance can take up to 30 minutes to complete. All logs will be collected and available after maintenance is completed. Please contact Zscaler Support if you have additional questions. Update - Wed, 02 Dec 2026 07:28:04 UTC This activity has been completed. Please contact Zscaler Support if y
+
+---
+
+## ZTB-IN-M1 Cloud Maintenance - ztb-in-m1
+- 公開: Wed, 02 Dec 2026 06:15:57 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/ztb-in-m1/posts/32986
+- 影響: 
+
+Zscaler will be performing cloud maintenance activity for ZTB-IN-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Wed, 02 Dec 2026 12:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
+
+---
+
+## ZPA Authentication Issue - zpatwo.net
+- 公開: Wed, 02 Dec 2026 04:35:29 GMT
+- ステータス: Resolved  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zpatwo.net/posts/32976
+- 影響: Customers may experience authentication issues with ZPA. Specifically, new users attempting to authenticate for the first time, as well as existing users who reach the re-authentication stage, may be unable to authenticate and may receive a 404 error. Currently connected users remain unaffected unless they are prompted to re-authenticate.
+
+Zscaler is currently investigating reports of issues with its Zpatwo.net Cloud. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Root Cause: Issue occurred due to a recent service update. Latest Update - Wed, 02 Dec 2026 05:13:00 UTC Zscaler has implemented the necessary measures 
+
+---
+
+## Amsterdam II and Zurich I Data Center Issue - zscalertwo.net, zscalerthree.net
+- 公開: Wed, 02 Dec 2026 02:31:01 GMT
+- ステータス: Resolved  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zscalertwo.net/posts/32971
+- 影響: Customers using IPSEC as traffic forwarding might have faced traffic related issues.
+
+Zscaler has detected an issue with its Amsterdam II, Zurich datacenter and is currently investigating the matter. If you’re currently experiencing any traffic impacting issues please failover to your secondary DC or any other alternate DC. For more information, please refer to the following support article. &nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). S
+
+---
 
 ## Reminder Notification for Upcoming New DCs and Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
 - 公開: Tue, 01 Dec 2026 00:32:32 GMT
@@ -59,11 +119,11 @@ Zscaler will enable IPv6 for VPN and UVPN services at the Chicago II (CHI2) Data
 
 ## Scheduled maintenance of Cloud Browser Isolation - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com
 - 公開: Fri, 27 Nov 2026 11:45:40 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/32936
 - 影響: 
 
-During the scheduled maintenance window, users will be unable to create or update Cloud Browser Isolation profiles. The ability to initiate new sessions may also be impacted. Active sessions will remain unaffected and will continue to function normally. For more information, please check our FAQ . If you need further assistance, contact Zscaler Support with reference to this activity. Status changes will be updated here when available.
+During the scheduled maintenance window, users will be unable to create or update Cloud Browser Isolation profiles. The ability to initiate new sessions may also be impacted. Active sessions will remain unaffected and will continue to function normally. For more information, please check our FAQ . If you need further assistance, contact Zscaler Support with reference to this activity. Status changes will be updated here when available. Update - Wed, 02 Dec 2026 23:06:40 UTC This activity has bee
 
 ---
 
@@ -144,65 +204,5 @@ This notification was posted in error, please ignore. &nbsp;Zscaler apologies fo
 - 影響: 
 
 This notification was posted in error there is currently no issue with our Atlanta II datacenter, please ignore. &nbsp;Zscaler apologies for any inconvenience caused.&nbsp; Zscaler has detected an issue with our Atlanta II datacenter and is currently investigating the matter. Your organization's policies are being enforced. All user logs are being collected and will be available at the resolution of this incident. If you’re currently experiencing any traffic impacting issues please failover to y
-
----
-
-## Bitbucket Scan Failures Affecting SSPM and/or Out-of-Band DLP - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Mon, 23 Nov 2026 21:29:54 GMT
-- ステータス: In Progress  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscaler.net/posts/32861
-- 影響: Customers using Zscaler’s Bitbucket integration may experience failures in SaaS Security Posture Management (SSPM) scans, out-of-band Data Loss Prevention (DLP) scans, or both. Affected scans may return incomplete results or no results.
-
-Zscaler is investigating scan failures affecting its Bitbucket integration. The issue may affect SaaS Security Posture Management (SSPM) scans, out-of-band Data Loss Prevention (DLP) scans, or both. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Latest Update - Thu, 26 Nov 2026 
-
----
-
-## Frankfurt VI (FRA6) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
-- 公開: Mon, 23 Nov 2026 19:26:41 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32856
-- 影響: 
-
-Zscaler will be performing hardware maintenance in the Fankfurt VI (FRA6) Datacenter. Maintenance window, Start: 2026-12-03 20:00 CET End: 2026-12-04 00:00 CET (i.e. 2026-12-03 19:00 - 23:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed. &nbsp;
-
----
-
-## Administration UI Issue - zscaler.net
-- 公開: Mon, 23 Nov 2026 14:12:19 GMT
-- ステータス: Resolved  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscaler.net/posts/32851
-- 影響: Customers will be unable to make Admin UI-related changes while the Admin UI is temporarily set to Read-Only Mode as part of the mitigation.
-
-We are investigating an issue with the administration UI on our zscaler.net Cloud. As a precautionary measure, the Admin UI will be temporarily set to Read Only Mode while we implement mitigation steps.We will provide further updates as soon as they are available. For more information, please check our FAQ . If you need further assistance, contact Zscaler Support with reference to this incident. Status changes will be updated here when available. Root Cause: The issue was caused by an unexpected
-
----
-
-## Administration UI and User Authentication Issues - zscalertwo.net
-- 公開: Sat, 21 Nov 2026 17:33:05 GMT
-- ステータス: Resolved  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscalertwo.net/posts/32846
-- 影響: Customers may encounter issues with Administation UI login, Authentication, User Policies, Zscaler Client Connector portal, Device Registration,
-
-Zscaler has detected an issue with the administration UI and user authentication on its zscalertwo.net Cloud.&nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Root Cause: Preliminary root cause is under investigation. Latest Update - Sun, 22 Nov 2026 04:32:44 UTC Following t
-
----
-
-## Zscaler update on NGNIX CVEs - NGINX2Root Flaws - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net, app.zsdpc.net, app.eu.zsdpc.net, zpabeta.net, zsdkone.net, zscalerrisk.net, admin.zscaleranalytics.net, zslogin.net, app.avalor.io, app.eu.avalor.io, app.aps.avalor.io, ztb-us-m2, ztb-us-m3 (beta), ztb-us-m4, ztb-us-m7, ztb-euc-m1, ztb-in-m1, pulsar, quasar, prod3, prod4, prod5, prod6, zseclipse.net, zsaiguard.net, app.in.zsdpc.net, ai-console.zscaler.com
-- 公開: Sat, 21 Nov 2026 00:00:00 GMT
-- ステータス:   カテゴリ: Advisory
-- URL: https://trust.zscaler.com/zscaler.net/posts/32841
-- 影響: 
-
-Zscaler is aware of&nbsp; CVE-2026-123007 ,&nbsp; CVE-2026-123633 ,&nbsp; CVE-2026-121810 ,&nbsp; CVE-2026-123634 , and&nbsp; CVE-2026-113425 ,&nbsp;NGINX2Root Flaws in NGINX.&nbsp; Our Security and Engineering teams are investigating potential impact of NGINX2Root and associated downstream dependencies. We will update this post as new information emerges. Separately, Zscaler recommends that customers who run NGINX in their own environments patch those installations to the&nbsp; latest vendor pr
-
----
-
-## Scheduled Maintenance Extended - SYD - zscalertwo.net
-- 公開: Fri, 20 Nov 2026 13:19:26 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscalertwo.net/posts/32836
-- 影響: 
-
-The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance for SYD DCs by Four hours. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. Update - Fri, 20 Nov 2026 16:46:39 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
 
 ---
