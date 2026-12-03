@@ -1,6 +1,83 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-03 23:17 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Hong Kong IV Data Center online - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- ## Data at Rest Scanning Issue - zscloud.net
+- ## ZTB-US-M4 Cloud Maintenance - ztb-us-m4
+- ## Additions to Zscaler Hub IP Address Ranges - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, zdxcloud.net
+- ## Upcoming Service Location Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+**追加内容（抜粋）:**
+> - 公開: Thu, 03 Dec 2026 22:59:01 GMT
+> - ステータス: In Progress  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscaler.net/posts/33021
+> - 影響:
+> Dear Zscaler Customer, You are receiving this notice in accordance with the&nbsp; Zscaler Service Continuity Policy . As part of our effort to enhance our Security Cloud’s robustness and performance, Zscaler will be bringing online a new Hong Kong IV (HKG4) data center. This facility will be added to the public resolution service (Auto Geo Proximity) on December 4, 2026. What if I have more questions?&nbsp; Contact Zscaler Support via the “Support” link at the top-right of the Zscaler Administra
+> ...他 25 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-02 23:17 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-03 23:16 UTC — ZDX リリースノート
+
+ソース: [https://help.zscaler.com/zdx/release-notes](https://help.zscaler.com/zdx/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2024
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2025
+**追加内容（抜粋）:**
+> - 2026-12-02T06:09Z | https://help.zscaler.com/zdx/release-upgrade-summary-2024
+> - 2026-12-02T06:08Z | https://help.zscaler.com/zdx/release-upgrade-summary-2026
+> - 2026-12-02T06:08Z | https://help.zscaler.com/zdx/release-upgrade-summary-2023
+> - 2026-12-02T06:05Z | https://help.zscaler.com/zdx/release-upgrade-summary-2025
+> 最終更新: 2026-12-02T06:09Z
+> ...他 3 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-02 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zdx/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-03 23:16 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2025
+**追加内容（抜粋）:**
+> - 2026-12-02T15:49Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> - 2026-12-02T06:49Z | https://help.zscaler.com/zpa/release-upgrade-summary-2025
+> 最終更新: 2026-12-02T15:49Z
+> 最終更新: 2026-12-02T06:49Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-02 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-03 23:16 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2025
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2024
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2019
+**追加内容（抜粋）:**
+> - 2026-12-02T14:00Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> - 2026-12-02T06:28Z | https://help.zscaler.com/zia/release-upgrade-summary-2025
+> - 2026-12-02T06:26Z | https://help.zscaler.com/zia/release-upgrade-summary-2024
+> - 2026-12-02T06:20Z | https://help.zscaler.com/zia/release-upgrade-summary-2021
+> - 2026-12-02T06:20Z | https://help.zscaler.com/zia/release-upgrade-summary-2019
+> ...他 8 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-02 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-02 23:17 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)

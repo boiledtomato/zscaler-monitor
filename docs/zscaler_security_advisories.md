@@ -1,11 +1,61 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-02 23:17 UTC  
+> 最終更新: 2026-12-03 23:17 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## Hong Kong IV Data Center online - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- 公開: Thu, 03 Dec 2026 22:59:01 GMT
+- ステータス: In Progress  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33021
+- 影響: 
+
+Dear Zscaler Customer, You are receiving this notice in accordance with the&nbsp; Zscaler Service Continuity Policy . As part of our effort to enhance our Security Cloud’s robustness and performance, Zscaler will be bringing online a new Hong Kong IV (HKG4) data center. This facility will be added to the public resolution service (Auto Geo Proximity) on December 4, 2026. What if I have more questions?&nbsp; Contact Zscaler Support via the “Support” link at the top-right of the Zscaler Administra
+
+---
+
+## Data at Rest Scanning Issue - zscloud.net
+- 公開: Thu, 03 Dec 2026 22:12:40 GMT
+- ステータス: Resolved  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zscloud.net/posts/33016
+- 影響: Customers may experience delays or failures in Data at Rest Scanning for Microsoft SaaS applications, which could impact the ability to apply DLP policy rules on data at rest.
+
+Zscaler has detected and is investigating an issue affecting the Data at Rest Scanning service on its zscloud.net Cloud. During this time, some customers may experience delays or failures in Data at Rest Scanning for Microsoft SaaS applications, which could impact the ability to apply DLP policy rules on data at rest. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP
+
+---
+
+## ZTB-US-M4 Cloud Maintenance - ztb-us-m4
+- 公開: Thu, 03 Dec 2026 04:12:32 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/ztb-us-m4/posts/33011
+- 影響: 
+
+Zscaler will be performing cloud maintenance activity for ZTB-US-M4 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Thu, 03 Dec 2026 07:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
+
+---
+
+## Additions to Zscaler Hub IP Address Ranges - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, zdxcloud.net
+- 公開: Thu, 03 Dec 2026 00:10:29 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33006
+- 影響: 
+
+Dear Zscaler Customer, In accordance with&nbsp; Zscaler Service Continuity Policy and per email notification sent on&nbsp; December 2, 2026 , we would like to notify you of the additions to the Zscaler Hub IP Addresses as listed below. These would be effective anytime on or after January 31, 2027; 60 days or more from the date the first email notification is sent. Please update your firewall policy rules and any upstream Access Control Lists (ACLs) to allow the new IP address ranges to avoid any
+
+---
+
+## Upcoming Service Location Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- 公開: Thu, 03 Dec 2026 00:01:41 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33001
+- 影響: 
+
+Dear Zscaler Customer, In accordance with&nbsp; Zscaler Service Continuity Policy and per email notification sent on&nbsp; December 2, 2026 , we would like to notify you of the upcoming expansions at the service locations listed below. These would be available anytime on or after January 31, 2027; 60 days or more from the date the first email notification is sent. Please update your firewall policy rules and any upstream Access Control Lists (ACLs) to allow the new IP address ranges to avoid any
+
+---
 
 ## Scheduled Maintenance Extended for Chicago, New York III Datacenters - zscalerthree.net
 - 公開: Wed, 02 Dec 2026 08:10:07 GMT
@@ -154,55 +204,5 @@ Zscaler is currently investigating reports of issues with its zscalerthree.net C
 - 影響: 
 
 Zscaler will enable IPv6 for VPN and UVPN services at the Singapore V (SIN5) Data Center. Services will be restarted in phases during the scheduled maintenance window to minimize disruption. Other Zscaler sites and Zscaler Services will continue to operate normally. Maintenance Window: Start time is December 1, 12:00 pm PST (December 1, 20:00 UTC) End time is December 1, 4:00 pm PST (December 2, 0:00 UTC)
-
----
-
-## Chennai III Datacenter Scheduled Maintenance - IPv6 Enablement - zscaler.net
-- 公開: Wed, 25 Nov 2026 19:51:45 GMT
-- ステータス: Postponed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32916
-- 影響: 
-
-Zscaler will enable IPv6 for VPN and UVPN services at the Chennai III (MAA3) Data Center. Services will be restarted in phases during the scheduled maintenance window to minimize disruption. Other Zscaler sites and Zscaler Services will continue to operate normally. Maintenance Window: Start time is November 30, 12:00 pm PST (November 30, 20:00 UTC) End time is November 30, 4:00 pm PST (December 1, 0:00 UTC)
-
----
-
-## China Premium Access Plus Shanghai Datacenter (Shanghai VI) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Wed, 25 Nov 2026 18:10:44 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32911
-- 影響: 
-
-Shanghai VI DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Plus Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-10 16:00:00 UTC End Time: 2026-12-10 19:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-11 00:00 - 2026-12-11 03:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be
-
----
-
-## China Premium Access Plus Beijing Datacenter (Beijing V) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Wed, 25 Nov 2026 18:08:24 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32906
-- 影響: 
-
-Beijing V DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Plus Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-03 16:00:00 UTC End Time: 2026-12-03 19:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-04 00:00 - 2026-12-04 03:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be o
-
----
-
-## New Notification - Posted in Error - Cancelled  - zscaler.net, zscalerone.net
-- 公開: Tue, 24 Nov 2026 11:03:25 GMT
-- ステータス: Cancelled  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscaler.net/posts/32901
-- 影響: 
-
-This notification was posted in error, please ignore. &nbsp;Zscaler apologies for any inconvenience caused.&nbsp; Zscaler has detected an issue with its datacenter and is currently investigating the matter. If you’re currently experiencing any traffic impacting issues please failover to your secondary DC or any other alternate DC. For more information, please refer to the following support article. &nbsp; We will continue to provide updates here as the investigation progresses. For detailed upda
-
----
-
-## Atlanta II Traffic Rerouted - Posted in Error - Cancelled - zscaler.net
-- 公開: Tue, 24 Nov 2026 10:50:14 GMT
-- ステータス: Cancelled  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscaler.net/posts/32866
-- 影響: 
-
-This notification was posted in error there is currently no issue with our Atlanta II datacenter, please ignore. &nbsp;Zscaler apologies for any inconvenience caused.&nbsp; Zscaler has detected an issue with our Atlanta II datacenter and is currently investigating the matter. Your organization's policies are being enforced. All user logs are being collected and will be available at the resolution of this incident. If you’re currently experiencing any traffic impacting issues please failover to y
 
 ---
