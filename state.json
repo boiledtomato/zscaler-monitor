@@ -1,26 +1,26 @@
 {
   "zia_release_notes": {
-    "hash": "7b231a53485b1e86987b98a450e12be90461f5bc75a0ae5bc7016eb57d36ec75",
-    "last_checked": "2026-12-03T23:16:33.038742+00:00",
-    "last_updated": "2026-12-03T23:16:33.038756+00:00",
+    "hash": "c33b5bb2c41b4ce1ec7e073499bb43f338ae2878223d144a68a849bcae6a4731",
+    "last_checked": "2026-12-04T23:15:02.178971+00:00",
+    "last_updated": "2026-12-04T23:15:02.178992+00:00",
     "initialized": true
   },
   "zpa_release_notes": {
-    "hash": "fe0b5c52ea9ee126075c49bdf300df5d39b0c3740f6efc1a23e7718e5e0cbd5a",
-    "last_checked": "2026-12-03T23:16:51.141313+00:00",
-    "last_updated": "2026-12-03T23:16:51.141327+00:00",
+    "hash": "a6e614a3351209336e290b93fbf1074ccb8b1430e41cef13254dffaac4c6c4c7",
+    "last_checked": "2026-12-04T23:15:19.234050+00:00",
+    "last_updated": "2026-12-04T23:15:19.234074+00:00",
     "initialized": true
   },
   "zdx_release_notes": {
-    "hash": "0d4713f4e5650f738a1d4aec25bbf873acd77bc35e609e38bf440631d949d65a",
-    "last_checked": "2026-12-03T23:17:09.139131+00:00",
-    "last_updated": "2026-12-03T23:17:09.139150+00:00",
+    "hash": "dcae0102f01b56bb2ac90abca1b6d7281d8c6c970b35d4bda7ad4ac13763e46a",
+    "last_checked": "2026-12-04T23:15:31.190773+00:00",
+    "last_updated": "2026-12-04T23:15:31.190787+00:00",
     "initialized": true
   },
   "security_advisories": {
-    "hash": "938322fd85f769b44df4ab2c0ddaf052c34131190ce1ee33c2a85d5593d9a4b4",
-    "last_checked": "2026-12-03T23:17:25.807811+00:00",
-    "last_updated": "2026-12-03T23:17:25.807826+00:00",
+    "hash": "eb7f8118bfcae298009e089f76dd457a019791fab4c21f05d9c839433c5f18da",
+    "last_checked": "2026-12-04T23:15:47.567266+00:00",
+    "last_updated": "2026-12-04T23:15:47.567283+00:00",
     "initialized": true
   },
   "product_updates": {

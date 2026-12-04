@@ -1,6 +1,64 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-04 23:15 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## London 5 (LON5) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- ## Dubai I (DXB1) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- ## Reporting and Logging Issue - zscaler.net
+**追加内容（抜粋）:**
+> - 公開: Fri, 04 Dec 2026 18:21:25 GMT
+> - ステータス: Upcoming  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscaler.net/posts/33036
+> - 影響:
+> Zscaler will be performing hardware maintenance in the London V (LON5) Datacenter. Maintenance window Start: 2026-12-16 22:00 GMT End: 2026-12-17 02:00 GMT (i.e. 2026-12-16 22:00 - 2026-12-17 02:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+> ...他 13 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-03 23:17 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-04 23:15 UTC — ZDX リリースノート
+
+ソース: [https://help.zscaler.com/zdx/release-notes](https://help.zscaler.com/zdx/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2025
+**追加内容（抜粋）:**
+> - 2026-12-03T08:55Z | https://help.zscaler.com/zdx/release-upgrade-summary-2025
+> 最終更新: 2026-12-03T08:55Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-03 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zdx/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-04 23:15 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-03T11:04Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> 最終更新: 2026-12-03T11:04Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-03 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-04 23:14 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-03T11:40Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-12-03T11:40Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-03 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-03 23:17 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)

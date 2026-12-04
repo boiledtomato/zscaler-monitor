@@ -1,11 +1,41 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-03 23:17 UTC  
+> 最終更新: 2026-12-04 23:15 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## London 5 (LON5) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- 公開: Fri, 04 Dec 2026 18:21:25 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33036
+- 影響: 
+
+Zscaler will be performing hardware maintenance in the London V (LON5) Datacenter. Maintenance window Start: 2026-12-16 22:00 GMT End: 2026-12-17 02:00 GMT (i.e. 2026-12-16 22:00 - 2026-12-17 02:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+
+---
+
+## Dubai I (DXB1) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- 公開: Fri, 04 Dec 2026 18:07:58 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33031
+- 影響: 
+
+Zscaler will be performing hardware maintenance in the Dubai I (DXB1) Datacenter. Maintenance window Start: 2026-12-15 22:00 GST End: 2026-12-16 02:00 GST (i.e. 2026-12-15 18:00 - 2026-12-15 22:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+
+---
+
+## Reporting and Logging Issue - zscaler.net
+- 公開: Fri, 04 Dec 2026 12:08:27 GMT
+- ステータス: Resolved  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zscaler.net/posts/33026
+- 影響: Customers may encounter intermittent 503/504 error pop-ups when running queries, including in Web Insights and Firewall Insights, even though the queries complete successfully and return valid results.
+
+Zscaler has detected an issue affecting Reporting and Logging on the zscaler.net cloud. Customers may encounter intermittent 503/504 error pop-ups when running queries, including in Web Insights and Firewall Insights, even though the queries complete successfully and return valid results. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and addition
+
+---
 
 ## Hong Kong IV Data Center online - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
 - 公開: Thu, 03 Dec 2026 22:59:01 GMT
@@ -174,35 +204,5 @@ Zscaler will enable IPv6 for VPN and UVPN services at the Chicago II (CHI2) Data
 - 影響: 
 
 During the scheduled maintenance window, users will be unable to create or update Cloud Browser Isolation profiles. The ability to initiate new sessions may also be impacted. Active sessions will remain unaffected and will continue to function normally. For more information, please check our FAQ . If you need further assistance, contact Zscaler Support with reference to this activity. Status changes will be updated here when available. Update - Wed, 02 Dec 2026 23:06:40 UTC This activity has bee
-
----
-
-## Jira and Confluence - SSPM and API CASB scanning stopped working - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Thu, 26 Nov 2026 00:00:00 GMT
-- ステータス:   カテゴリ: Advisory
-- URL: https://trust.zscaler.com/zscaler.net/posts/32931
-- 影響: 
-
-API CASB and SSPM scans for Jira and Confluence have failed and been interrupted since November 23, 2026, due to an upstream Atlassian authentication service outage. Although Atlassian has fully resolved their incident and their servers are back to normal, the interrupted connection has left affected integrations in a "Reauthorization Required" state. Impact: Integration Disruption: Because of the degraded Atlassian authentication server, existing integrations for SSPM and API CASB (Data at rest
-
----
-
-## Experience Center Issue - zscalerthree.net
-- 公開: Thu, 26 Nov 2026 06:37:27 GMT
-- ステータス: Resolved  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscalerthree.net/posts/32926
-- 影響: Customers accessing the Experience Center portal may experience slowness, with certain portal features taking longer than expected to load. 
-
-Zscaler is currently investigating reports of issues with its zscalerthree.net Cloud. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Root Cause: Root cause remains under investigation. Mitigation was successful following node restarts. Latest Update - Thu, 26 Nov 2026 14:42:06 U
-
----
-
-## Singapore V Datacenter Scheduled Maintenance - IPv6 Enablement - zscaler.net
-- 公開: Wed, 25 Nov 2026 21:06:07 GMT
-- ステータス: Postponed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32921
-- 影響: 
-
-Zscaler will enable IPv6 for VPN and UVPN services at the Singapore V (SIN5) Data Center. Services will be restarted in phases during the scheduled maintenance window to minimize disruption. Other Zscaler sites and Zscaler Services will continue to operate normally. Maintenance Window: Start time is December 1, 12:00 pm PST (December 1, 20:00 UTC) End time is December 1, 4:00 pm PST (December 2, 0:00 UTC)
 
 ---
