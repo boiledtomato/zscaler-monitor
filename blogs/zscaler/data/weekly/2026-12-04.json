@@ -1,0 +1,343 @@
+{
+ "friday": "2026-12-04",
+ "since": "2026-11-27",
+ "until": "2026-12-03",
+ "products": {
+  "zcc": {
+   "name": "Zscaler Client Connector（ZCC）",
+   "entries": [
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 5.0.0.1320 for Windows",
+     "title": "Zscaler Client Connector 5.0.0.1320 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nFixes an issue where Microsoft Teams calls disconnected after about 30 seconds when multiple Windows QoS policies were configured to prioritize Teams traffic on a device with a Wi-Fi 7 network adapter connected to a mesh Wi-Fi network (e.g., Google Wifi AC-1304) due to how Zscaler Client Connector applied transmit checksum offload settings on the network adapter.\nFixes an issue where Internet & SaaS Disaster Recovery didn’t activate when Zscaler Client Connector was connected to a VPN if another configured DNS server responded before the VPN DNS server with the required Disaster Recovery TXT record.\nUpdates Zscaler Client Connector to accept RFC5322 Standard supported special characters (e.g., an apostrophe [’]) in the partner tenant username.\nFixes an issue where the incorrect device ID was sent with the installation parameters used to install the endpoint software used with Endpoint AI Security, resulting in many physical devices associated with the same user name and device ID.\nFixes an issue where users couldn’t complete Private Access step-up authentication if browser-based authentication was enabled and Internet & SaaS step-up authentication was disabled.\nFixes an issue where Zscaler Client Connector didn’t close a Microtunnel (M-Tunnel) for a Double Encryption-enabled app after the server ended the session, causing the application to become unresponsive until its timeout.\nFixes an issue where, if the Send Location Hint to Client Connector option was enabled, Zscaler Client Connector didn’t renew its stale SCCM virtual adapter after 4 hours, causing the SCCM client to fail to assign a correct distribution point.\nFixes an issue where, if users were logged out of Zscaler Client Connector, users could uninstall the app without the configured password if Zscaler Client Connector was installed using a policy token for an app profile with the Machine Tunnel enabled.\nFixes an issue where Zscaler Client Connector didn’t submit the request when users clicked Report an Issue if the Restart Services and Repair App option was disabled.\nFixes an issue where Zscaler Client Connector could remain stuck connecting to Private Access after switching from a machine tunnel to a user tunnel.\nFixes an issue where users couldn't access some Private Access resources when Zscaler Client Connector returned an empty response",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/verifying-access-applications-classic-ui",
+      "https://help.zscaler.com/zpa/configuring-defined-application-segments#define-clientconnector",
+      "https://help.zscaler.com/zpa/adding-ip-ranges",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-passwords-access-unattended-mode",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-user-access-restart-and-repair-options-zscaler-client-connector"
+     ],
+     "anchor": "id-1547401",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 4.9.0.540 for Windows",
+     "title": "Zscaler Client Connector 4.9.0.540 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nFixes an issue where Microsoft Teams calls disconnected after about 30 seconds when multiple Windows QoS policies were configured to prioritize Teams traffic on a device with a Wi-Fi 7 network adapter connected to a mesh Wi-Fi network (e.g., Google Wifi AC-1304) due to how Zscaler Client Connector applied transmit checksum offload settings on the network adapter.\nFixes an issue where Internet & SaaS Disaster Recovery didn’t activate when Zscaler Client Connector was connected to a VPN if another configured DNS server responded before the VPN DNS server with the required Disaster Recovery TXT record.\nUpdates Zscaler Client Connector to accept RFC5322 Standard supported special characters (e.g., an apostrophe [’]) in the partner tenant username.\nFixes an issue where Internet & SaaS could reconnect after it was disabled from the ZSACLI.\nFixes an issue where users couldn’t complete Private Access step-up authentication if browser-based authentication was enabled and Internet & SaaS step-up authentication was disabled.\nFixes an issue where Zscaler Client Connector didn’t close a Microtunnel (M-Tunnel) for a Double Encryption-enabled app after the server ended the session, causing the application to become unresponsive until its timeout.\nFixes an issue where, if the Send Location Hint to Client Connector option was enabled, Zscaler Client Connector didn’t renew its stale SCCM virtual adapter after 4 hours, causing the SCCM client to fail to assign a correct distribution point.\nFixes an issue where, if users were logged out of Zscaler Client Connector, users could uninstall the app without the configured password if Zscaler Client Connector was installed using a policy token for an app profile with the Machine Tunnel enabled.\nFixes an issue where Zscaler Client Connector didn’t submit the request when users clicked Report an Issue if the Restart Services and Repair App option was disabled.\nFixes an issue where Zscaler Client Connector could remain stuck connecting to Private Access after switching from a machine tunnel to a user tunnel.\nFixes an issue where users couldn't access some Private Access resources when Zscaler Client Connector returned an empty response for a large DNS SRV (Service record) lookup needing truncation.\nImproves synchronization and overall stability when using Dynamic ZIA Service Edge As",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/interacting-zscaler-client-connector-remotely",
+      "https://help.zscaler.com/zscaler-client-connector/verifying-access-applications-classic-ui",
+      "https://help.zscaler.com/zpa/configuring-defined-application-segments#define-clientconnector",
+      "https://help.zscaler.com/zpa/adding-ip-ranges",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-passwords-access-unattended-mode"
+     ],
+     "anchor": "id-1547813",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 4.10.0.524 for Windows",
+     "title": "Zscaler Client Connector 4.10.0.524 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nFixes an issue where Microsoft Teams calls disconnected after about 30 seconds when multiple Windows QoS policies were configured to prioritize Teams traffic on a device with a Wi-Fi 7 network adapter connected to a mesh Wi-Fi network (e.g., Google Wifi AC-1304) due to how Zscaler Client Connector applied transmit checksum offload settings on the network adapter.\nFixes an issue where Internet & SaaS Disaster Recovery didn’t activate when Zscaler Client Connector was connected to a VPN if another configured DNS server responded before the VPN DNS server with the required Disaster Recovery TXT record.\nUpdates Zscaler Client Connector to accept RFC5322 Standard supported special characters (e.g., an apostrophe [’]) in the partner tenant username.\nFixes an issue where Internet & SaaS could reconnect after it was disabled from the ZSACLI.\nFixes an issue where users couldn’t complete Private Access step-up authentication if browser-based authentication was enabled and Internet & SaaS step-up authentication was disabled.\nFixes an issue where Zscaler Client Connector didn’t close a Microtunnel (M-Tunnel) for a Double Encryption-enabled app after the server ended the session, causing the application to become unresponsive until its timeout.\nFixes an issue where, if the Send Location Hint to Client Connector option was enabled, Zscaler Client Connector didn’t renew its stale SCCM virtual adapter after 4 hours, causing the SCCM client to fail to assign a correct distribution point.\nFixes an issue where, if users were logged out of Zscaler Client Connector, users could uninstall the app without the configured password if Zscaler Client Connector was installed using a policy token for an app profile with the Machine Tunnel enabled.\nFixes an issue where Zscaler Client Connector didn’t submit the request when users clicked Report an Issue if the Restart Services and Repair App option was disabled.\nFixes an issue where Zscaler Client Connector could remain stuck connecting to Private Access after switching from a machine tunnel to a user tunnel.\nFixes an issue where users couldn't access some Private Access resources when Zscaler Client Connector returned an empty response for a large DNS SRV (Service record) lookup needing truncation.\nImproves synchronization and overall stability when using Dynamic ZIA Service Edge As",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/interacting-zscaler-client-connector-remotely",
+      "https://help.zscaler.com/zscaler-client-connector/verifying-access-applications-classic-ui",
+      "https://help.zscaler.com/zpa/configuring-defined-application-segments#define-clientconnector",
+      "https://help.zscaler.com/zpa/adding-ip-ranges",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-passwords-access-unattended-mode"
+     ],
+     "anchor": "id-1547808",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 5.0.0.1018 for macOS",
+     "title": "Zscaler Client Connector 5.0.0.1018 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nEnables automatic installation of the Endpoint AI Security module through Zscaler Client Connector for Authentication Service users when Endpoint AI Security service entitlement is enabled. To learn more, contact your Zscaler Account team.\nFixes an issue where Zscaler Client Connector would re-enable Internet & SaaS after the user's device woke from sleep, despite the Reactivate ZIA After option being set to 0 minutes in the user's app profile.\nFixes an issue where users could not reauthenticate to Private Access after clicking Authenticate Early in the modernized Zscaler Client Connector UI and received a Failed to Authenticate User error.\nReverts support added in only Zscaler Client Connector versions 4.5.2.386, 4.7.0.393, 4.8.0.295, 4.10.0.54, and 5.0.0.963 that ignored the Drop IPv6 in Dual Stack Network setting in forwarding profiles when Transparent Proxy-based Interception mode was enabled. Zscaler Client Connector again applies the Drop IPv6 in Dual Stack Network setting in a user's forwarding profile when in Transparent Proxy-based Interception mode.\nFixes an issue where Kerberos tickets did not refresh for users after switching from an off-trusted network with Private Access enabled to a on-trusted network with Private Access disabled when Transparent Proxy-based Interception mode was enabled.\nFixes an issue where users could enable Exemption Mode for Endpoint Data Loss Prevention (DLP) in Zscaler Client Connector without entering a password.",
+     "links": [],
+     "anchor": "id-1547819",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 4.8.0.311 for macOS",
+     "title": "Zscaler Client Connector 4.8.0.311 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nSupports wildcard-based domain bypasses using VPN Gateway Bypass in App Profiles.\nSupports immediately restarting Zscaler Tunnel (Z-Tunnel) after a device wakes up from sleep regardless of the Reconnect Tunnel on System Wakeup setting in a user's app profile.\nReverts support added in only Zscaler Client Connector versions 4.5.2.386, 4.7.0.393, 4.8.0.295, 4.10.0.54, and 5.0.0.963 that ignored the Drop IPv6 in Dual Stack Network setting in forwarding profiles when Transparent Proxy-based Interception mode was enabled. Zscaler Client Connector again applies the Drop IPv6 in Dual Stack Network setting in a user's forwarding profile when in Transparent Proxy-based Interception mode.\nFixes an issue where Kerberos tickets did not refresh for users after switching from an off-trusted network with Private Access enabled to a on-trusted network with Private Access disabled when Transparent Proxy-based Interception mode was enabled.",
+     "links": [],
+     "anchor": "id-1547821",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 4.7.0.402 for macOS",
+     "title": "Zscaler Client Connector 4.7.0.402 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nSupports wildcard-based domain bypasses using VPN Gateway Bypass in App Profiles.\nReverts support added in only Zscaler Client Connector versions 4.5.2.386, 4.7.0.393, 4.8.0.295, 4.10.0.54, and 5.0.0.963 that ignored the Drop IPv6 in Dual Stack Network setting in forwarding profiles when Transparent Proxy-based Interception mode was enabled. Zscaler Client Connector again applies the Drop IPv6 in Dual Stack Network setting in a user's forwarding profile when in Transparent Proxy-based Interception mode.",
+     "links": [],
+     "anchor": "id-1547822",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 4.5.2.396 for macOS",
+     "title": "Zscaler Client Connector 4.5.2.396 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nSupports wildcard-based domain bypasses using VPN Gateway Bypass in App Profiles.\nReverts support added in only Zscaler Client Connector versions 4.5.2.386, 4.7.0.393, 4.8.0.295, 4.10.0.54, and 5.0.0.963 that ignored the Drop IPv6 in Dual Stack Network setting in forwarding profiles when Transparent Proxy-based Interception mode was enabled. Zscaler Client Connector again applies the Drop IPv6 in Dual Stack Network setting in a user's forwarding profile when in Transparent Proxy-based Interception mode.",
+     "links": [],
+     "anchor": "id-1547823",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release Available: Client Connector 4.10.0.73 for macOS",
+     "title": "Zscaler Client Connector 4.10.0.73 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nSupports wildcard-based domain bypasses using VPN Gateway Bypass in App Profiles.\nSupports immediately restarting Zscaler Tunnel (Z-Tunnel) after a device wakes up from sleep regardless of the Reconnect Tunnel on System Wakeup setting in a user's app profile.\nEnables automatic installation of the Endpoint AI Security module through Zscaler Client Connector for Authentication Service users when Endpoint AI Security service entitlement is enabled. To learn more, contact your Zscaler Account team.\nReverts support added in only Zscaler Client Connector versions 4.5.2.386, 4.7.0.393, 4.8.0.295, 4.10.0.54, and 5.0.0.963 that ignored the Drop IPv6 in Dual Stack Network setting in forwarding profiles when Transparent Proxy-based Interception mode was enabled. Zscaler Client Connector again applies the Drop IPv6 in Dual Stack Network setting in a user's forwarding profile when in Transparent Proxy-based Interception mode.\nFixes an issue where Kerberos tickets did not refresh for users after switching from an off-trusted network with Private Access enabled to a on-trusted network with Private Access disabled when Transparent Proxy-based Interception mode was enabled.",
+     "links": [],
+     "anchor": "id-1547820",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Release in Limited Availability: Client Connector 5.0 for Linux",
+     "title": "Zscaler Client Connector 5.0 Enhancements and Fixes",
+     "text": "Updates POCO C++ Libraries to version 1.14.\nUpdates OpenSSL to version 3.5.7.\nModernizes Zscaler Client Connector to provide users with clear status and actionable, natural-language guidance, while keeping technical details within easy reach if they must engage Zscaler Support.\nSupports the TLS 1.3 protocol, and updates Zscaler Client Connector to automatically connect using TLS 1.3 and fall back to TLS 1.2 if the server doesn't support TLS 1.3.\nSupports using a custom logo in place of the Zscaler logo in the various screens of the new, modernized Zscaler Client Connector UI and in pop-up notifications.\nAdds support for the French and German languages based on localization settings on the device.\nSupports the following installation changes: Red Hat Package Manager (RPM) downloads now provide the standalone RPM package instead of a TAR archive. Zscaler Client Connector bundles its own Qt and Qt WebEngine, so these components no longer must be installed through the system package manager.\nAdds an option to allow Zscaler to retrieve and analyze Zscaler Client Connector log bundles to expedite resolution of customer-reported issues and to proactively resolve internal issues. Zscaler recommends enabling this feature. To learn more, see Enabling Auto System.\nSupports Ubuntu 26.\nUpdates Zscaler Client Connector to exclude compromised TLS intermediate certificates associated with digital certificate provider eMudhra when loading root certificates. To learn more, see the trust post.\nUpdates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/enabling-auto-system-info-and-log-fetch"
+     ],
+     "anchor": "id-1547845",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Linux",
+     "platforms": [
+      "Linux"
+     ]
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Release Available: Client Connector 5.0.1.275 for Android",
+     "title": "Zscaler Client Connector 5.0.1.275 Enhancements and Fixes",
+     "text": "Adds the MDM-managed configuration parameter enableScreenCaptureProtection, which lets admins allow or block screen capture, recording, and sharing on Zscaler Client Connector sign-in screens. To learn more, see Supported Parameters for Zscaler Client Connector for Android and Android on ChromeOS.\nAdds the MDM-managed configuration parameter enableAppIntegrityCheck, which lets admins disable the app signature verification check that runs at launch. To learn more, see Supported Parameters for Zscaler Client Connector for Android and Android on ChromeOS.\nUpdates Zscaler Client Connector to exclude two additional eMudhra root certificates from its trusted certificate list. To learn more, see the trust post.\nFixes a Firebase crash.\nFixes an issue where some enrolled devices listed on the Device Overview page of the Zscaler Admin Console were missing information in the Owner field even when the option Collect Device Owner Information is enabled in Advanced Settings.\nFixes an issue that prevented apps targeting Android 17 (API 37) from accessing Private Access applications through Zscaler Client Connector without the ACCESS_LOCAL_NETWORK (Nearby devices) permission.",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/parameters-guide-zscaler-client-connector-android-and-android-chromeos"
+     ],
+     "anchor": "id-1547847",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Android",
+     "platforms": [
+      "Android",
+      "ChromeOS"
+     ]
+    },
+    {
+     "date": "2026-12-02",
+     "category": "Release Available: Client Connector 5.0.4 for iOS",
+     "title": "Zscaler Client Connector 5.0.4 Enhancements and Fixes",
+     "text": "Fixes an issue that caused Zscaler Client Connector to crash on launch when unparsable characters were pushed through the app configuration using an MDM.\nFixes an issue where Private Access posture results were delayed by 2–3 minutes after login, temporarily preventing posture-gated applications from connecting.\nFixes an intermittent race condition that occurred during a network configuration fetch when the SystemDNSEnabled parameter was used via an MDM or when the Prioritize System DNS option in App Profiles was enabled.\nFixes an issue where the client didn’t resume receiving Private Service Edge responses after a device woke from sleep by using the optional parameter ZpaKeepAliveFrequency.",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/configuring-zscaler-client-connector-app-profiles"
+     ],
+     "anchor": "id-1547942",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "iOS",
+     "platforms": [
+      "iOS"
+     ]
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026"
+   ]
+  },
+  "zia": {
+   "name": "Zscaler Internet Access（ZIA）",
+   "entries": [
+    {
+     "date": "2026-11-30",
+     "category": "Feature in Limited Availability",
+     "title": "Direct Traffic Forwarding to Internet & SaaS from Zero Trust Browser",
+     "text": "Zero Trust Browser supports direct traffic forwarding to Internet & SaaS (ZIA) from the Enterprise Browser and Browser Extension, securing endpoints and closing security gaps in cases where traditional kernel agents cannot be deployed (e.g., unmanaged bring-your-own devices, contractors, and third-party vendors).\nTo learn more, see Forwarding Traffic to Internet & SaaS and Private Access from Zero Trust Browser.",
+     "links": [
+      "https://help.zscaler.com/zero-trust-browser/forwarding-traffic-internet-saas-and-private-access-zero-trust-browser"
+     ],
+     "anchor": "id-1546916",
+     "page": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+     "cloud": "zscaler.net",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Feature Available",
+     "title": "Support for Dedicated Geolocalized IP",
+     "text": "The Dedicated Geolocalized IP feature allows global organizations to subscribe to dedicated geo IP addresses that are unique to the organization as well as mapped to the country of their choice. This feature enables users to forward traffic via dedicated source IP addresses to destinations that require the country's local source IP address for access. The dedicated geolocalized IP feature leverages Geo IP forwarding policies to forward traffic.\nTo learn more, see Configuring Forwarding Policy and Understanding Dedicated Geolocalized IP.\nAs part of this feature, the following enhancements are available in the Zscaler Admin Console:\nGeolocalized IP\nA new tab, Geolocalized IP, is added to the Infrastructure > Internet & SaaS > Dedicated IP page. This page lists the dedicated geo IP addresses provisioned for your organization by Zscaler for the countries you have selected.\nTo learn more, see About Dedicated Geolocalized IP.\nUpdate to Forwarding Control Policy Endpoint\nThe Forwarding Control Policy endpoint category in the cloud service API includes a new endpoint, GET /geoLocalized, that enables you to retrieve a list of geolocalized IP addresses for an organization.\nTo learn more about each endpoint, see the API Reference and API Rate Limit Summary.",
+     "links": [
+      "https://help.zscaler.com/zia/configuring-forwarding-policy",
+      "https://help.zscaler.com/zia/understanding-dedicated-geolocalized-ip",
+      "https://help.zscaler.com/zia/about-dedicated-geolocalized-ip",
+      "https://help.zscaler.com/zia/about-api",
+      "https://help.zscaler.com/zia/api-rate-limit-summary"
+     ],
+     "anchor": "id-1529358",
+     "page": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+     "cloud": "zscaler.net",
+     "platforms": []
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zia/release-upgrade-summary-2026"
+   ]
+  },
+  "zpa": {
+   "name": "Zscaler Private Access（ZPA）",
+   "entries": [
+    {
+     "date": "2026-11-30",
+     "category": "Feature in Limited Availability",
+     "title": "Business Continuity Insights Planner",
+     "text": "The Business Continuity Insights Planner is an infrastructure planning sizing tool for Private Cloud Controllers and Private Service Edges. The tool provides vCPU, RAM, storage, and instance count recommendations based on user load and throughput, and includes N+1 redundancy guidance to support resilient failover deployments.\nTo learn more, see Viewing the Business Continuity Insights Planner.",
+     "links": [
+      "https://help.zscaler.com/zpa/viewing-business-continuity-insights-planner"
+     ],
+     "anchor": "id-1542165",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    },
+    {
+     "date": "2026-11-30",
+     "category": "Feature in Limited Availability",
+     "title": "Direct Traffic Forwarding to Private Access from Zero Trust Browser",
+     "text": "Zero Trust Browser supports direct traffic forwarding to Private Access (ZPA) from the Enterprise Browser and Browser Extension, securing endpoints and closing security gaps in cases where traditional kernel agents cannot be deployed (e.g., unmanaged bring-your-own devices, contractors, and third-party vendors).\nAs part of this feature, you can enable Enterprise Browser and Browser Extension client types in Access or Timeout policies. These client types are logged in both User Activity and User Status Diagnostics.\nTo learn more, see Forwarding Traffic to Internet & SaaS and Private Access from Zero Trust Browser.",
+     "links": [
+      "https://help.zscaler.com/zero-trust-browser/forwarding-traffic-internet-saas-and-private-access-zero-trust-browser"
+     ],
+     "anchor": "id-1546917",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Feature Available",
+     "title": "Privileged Remote Access (PRA) Portal Timeout Enhancement",
+     "text": "You can configure portal idle timeout for user portals and privileged portals, including the idle timeout duration and when the timeout warning appears. Users can delay timeout up to three times. The maximum portal session duration is 7 days, regardless of whether the portal is in use or is idle. Reauthentication is required when the portal expires and when the maximum portal session duration is reached.\nTo learn more, see:\nConfiguring Privileged Portals\nEditing Privileged Portals\nConfiguring User Portals\nEditing User Portals",
+     "links": [
+      "https://help.zscaler.com/zpa/configuring-privileged-portals",
+      "https://help.zscaler.com/zpa/editing-privileged-portals",
+      "https://help.zscaler.com/zpa/configuring-user-portals",
+      "https://help.zscaler.com/zpa/editing-user-portals"
+     ],
+     "anchor": "id-1546819",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-02",
+     "category": "Feature in Limited Availability",
+     "title": "Microtenant Support for VPN (for Legacy Apps)",
+     "text": "Role-based administration control via a Microtenant is supported for VPN (for Legacy Apps). Additionally, you can enable approval-based access without an authentication domain when adding a Microtenant.\nContact Zscaler Support to enable this feature for your organization.\nTo learn more, see:\nAbout Microtenants\nConfiguring Microtenants\nMoving Resources from a Microtenant",
+     "links": [
+      "https://help.zscaler.com/zpa/about-microtenants",
+      "https://help.zscaler.com/zpa/configuring-microtenants",
+      "https://help.zscaler.com/zpa/moving-resources-microtenant"
+     ],
+     "anchor": "id-1542713",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-02",
+     "category": "Feature in Limited Availability",
+     "title": "Support for Microtenants in VPN (for Legacy Apps)",
+     "text": "This release supports hosting VPN (for Legacy Apps) in each Microtenant.\nTo learn more, see Microtenant Support for VPN (for Legacy Apps).",
+     "links": [
+      "https://help.zscaler.com/zpa/release-upgrade-summary-2026?applicable_category=private.zscaler.com&deployment_date=2026-12-02&id=1542713"
+     ],
+     "anchor": "id-1542978",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zpa/app-connector-release-summary-2026",
+    "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026"
+   ]
+  },
+  "zdx": {
+   "name": "Zscaler Digital Experience（ZDX）",
+   "entries": [
+    {
+     "date": "2026-11-30",
+     "category": "Feature Available",
+     "title": "Remediation Settings Enhancement",
+     "text": "Configure the Remediation Settings to check the PowerShell Execution Policy based on strictness level.\nTo learn more, see Configuring Remediation Settings.",
+     "links": [
+      "https://help.zscaler.com/zdx/configuring-remediation-settings"
+     ],
+     "anchor": "id-1543100",
+     "page": "https://help.zscaler.com/zdx/release-upgrade-summary-2026",
+     "cloud": "zdxcloud.net",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-01",
+     "category": "Feature in Limited Availability",
+     "title": "Auto-Deploy ZDX Wizard",
+     "text": "For first-time Digital Experience (ZDX) admins, you can deploy ZDX in a wizard to start monitoring applications and their Digital Experience if you:\nHave never deployed ZDX.\nHave ZDX Standard subscription.\nAccess the Auto-Deploy ZDX Wizard in the Zscaler Admin Console from the following locations:\nExperience Center Landing Page > Learn More\nNavigation Menu > Digital Experience > Overview or Learn More\nUse the Auto-Deploy ZDX Wizard to start monitoring Digital Experience for your users and their applications.\nTo learn more, see Using the Auto-Deploy ZDX Wizard.",
+     "links": [
+      "https://help.zscaler.com/unified/viewing-experience-center-home-page",
+      "https://help.zscaler.com/unified/signing-zscaler-admin-console#navigating-admin-portal",
+      "https://help.zscaler.com/zdx/using-auto-deploy-zdx-wizard"
+     ],
+     "anchor": "id-1547133",
+     "page": "https://help.zscaler.com/zdx/release-upgrade-summary-2026",
+     "cloud": "zdxcloud.net",
+     "platforms": []
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zdx/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026"
+   ]
+  }
+ }
+}
