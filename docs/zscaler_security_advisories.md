@@ -1,6 +1,6 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-04 23:15 UTC  
+> 最終更新: 2026-12-05 23:16 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
@@ -39,7 +39,7 @@ Zscaler has detected an issue affecting Reporting and Logging on the zscaler.net
 
 ## Hong Kong IV Data Center online - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
 - 公開: Thu, 03 Dec 2026 22:59:01 GMT
-- ステータス: In Progress  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/33021
 - 影響: 
 

@@ -1,6 +1,62 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-05 23:16 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**追加内容（抜粋）:**
+> - ステータス: Completed  カテゴリ: Scheduled maintenance
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-04 23:15 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-05 23:16 UTC — ZDX リリースノート
+
+ソース: [https://help.zscaler.com/zdx/release-notes](https://help.zscaler.com/zdx/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-03T22:20Z | https://help.zscaler.com/zdx/release-upgrade-summary-2026
+> 最終更新: 2026-12-03T22:20Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-04 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zdx/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-05 23:15 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/network-connector-release-summary-2026
+- ## https://help.zscaler.com/zpa/app-connector-release-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-04T14:10Z | https://help.zscaler.com/zpa/network-connector-release-summary-2026
+> - 2026-12-04T12:50Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
+> - 2026-12-04T11:04Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> 最終更新: 2026-12-04T14:10Z
+> 最終更新: 2026-12-04T12:50Z
+> ...他 1 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-04 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-05 23:15 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-04T11:35Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-12-04T11:35Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-04 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-04 23:15 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
