@@ -1,11 +1,41 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-05 23:16 UTC  
+> 最終更新: 2026-12-06 23:14 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## Scheduled Maintenance Extended - zscloud.net
+- 公開: Sun, 06 Dec 2026 06:10:15 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscloud.net/posts/33051
+- 影響: 
+
+The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance of the zscloud.net cloud by 1 hour. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. Update - Sun, 06 Dec 2026 07:21:08 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
+
+---
+
+## Scheduled Maintenance Extended - zscalerthree.net
+- 公開: Sun, 06 Dec 2026 05:49:03 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscalerthree.net/posts/33046
+- 影響: 
+
+The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance of the zscalerthree.net cloud by 2 hours. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. &nbsp; &nbsp; Update - Sun, 06 Dec 2026 07:24:14 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
+
+---
+
+## IPSEC Tunnel Establishment issue - zscalertwo.net
+- 公開: Sun, 06 Dec 2026 00:01:06 GMT
+- ステータス: Resolved  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zscalertwo.net/posts/33041
+- 影響: Customers on zscalertwo.net cloud will experience failures establishing new PSK/FQDN-based IPsec VPN tunnels or applying PSK/FQDN credential changes to existing tunnels.
+
+Zscaler has detected an issue with its zscalertwo.net Cloud.&nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Root Cause: Root cause of the issue is attributed to a recent feature enablement on the ZS2 cloud. Update - Sun, 06 Dec 2026 00:53:49 UTC Zscaler has identified the 
+
+---
 
 ## London 5 (LON5) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
 - 公開: Fri, 04 Dec 2026 18:21:25 GMT
@@ -174,35 +204,5 @@ Shanghai VI DC network providers have advised emergency maintenance work as belo
 - 影響: 
 
 Beijing IV DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-01 13:00:00 UTC End Time: 2026-12-01 15:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-01 21:00 - 2026-12-01 23:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be obser
-
----
-
-## Frankfurt VI (FRA6 Datacenter Network Maintenance - zscaler.net
-- 公開: Mon, 30 Nov 2026 18:21:17 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32946
-- 影響: 
-
-Zscaler will be performing hardware maintenance in the Fankfurt VI (FRA6) Datacenter. Maintenance window, Start: 2026-12-01 20:00 CET End: 2026-12-01 22:00 CET (i.e. 2026-12-03 19:00 - 21:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed. Update - Tue, 01 Dec 2026 21:46:17 UTC This activity has been completed. Please contact Zscaler Support if you have additional ques
-
----
-
-## Chicago II Datacenter Scheduled Maintenance - IPv6 Enablement - zscaler.net
-- 公開: Mon, 30 Nov 2026 17:52:15 GMT
-- ステータス: Postponed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32941
-- 影響: 
-
-Zscaler will enable IPv6 for VPN and UVPN services at the Chicago II (CHI2) Data Center. Services will be restarted in phases during the scheduled maintenance window to minimize disruption. Other Zscaler sites and Zscaler Services will continue to operate normally. Maintenance Window: Start time is December 1, 7:00 pm PST (December 2, 3:00 UTC) End time is December 1, 11:00 pm PST (December 2, 7:00 UTC)
-
----
-
-## Scheduled maintenance of Cloud Browser Isolation - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com
-- 公開: Fri, 27 Nov 2026 11:45:40 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32936
-- 影響: 
-
-During the scheduled maintenance window, users will be unable to create or update Cloud Browser Isolation profiles. The ability to initiate new sessions may also be impacted. Active sessions will remain unaffected and will continue to function normally. For more information, please check our FAQ . If you need further assistance, contact Zscaler Support with reference to this activity. Status changes will be updated here when available. Update - Wed, 02 Dec 2026 23:06:40 UTC This activity has bee
 
 ---

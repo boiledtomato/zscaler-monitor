@@ -1,6 +1,38 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-06 23:14 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Scheduled Maintenance Extended - zscloud.net
+- ## Scheduled Maintenance Extended - zscalerthree.net
+- ## IPSEC Tunnel Establishment issue - zscalertwo.net
+**追加内容（抜粋）:**
+> - 公開: Sun, 06 Dec 2026 06:10:15 GMT
+> - ステータス: Completed  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscloud.net/posts/33051
+> - 影響:
+> The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance of the zscloud.net cloud by 1 hour. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. Update - Sun, 06 Dec 2026 07:21:08 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
+> ...他 13 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-05 23:16 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-06 23:14 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-05T06:55Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-12-05T06:55Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-05 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-05 23:16 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
