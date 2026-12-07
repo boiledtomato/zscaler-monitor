@@ -1,11 +1,41 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-06 23:14 UTC  
+> 最終更新: 2026-12-07 23:15 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## China Premium Access Shanghai Datacenter (Shanghai IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- 公開: Mon, 07 Dec 2026 17:51:04 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33066
+- 影響: 
+
+Shanghai IV DC network providers have scheduled supplier interconnectivity port maintenance to improve overall service quality and network stability. During the maintenance window, some customers using China Premium Access services may experience intermittent connectivity disruptions. Start Time:&nbsp; 2026/12/09 16:00 (UTC)&nbsp; End Time: 2026/12/09 19:00 (UTC)&nbsp; (Datacenter Local Time&nbsp; 2026-12-10 00:00 - 2026-12-10 03:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Schedule
+
+---
+
+## Zero Trust Branch AMER Region Cloud Upgrade and Maintenance - ztb-us-m2, ztb-us-m3 (beta), ztb-us-m7
+- 公開: Mon, 07 Dec 2026 15:55:54 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/ztb-us-m2/posts/33061
+- 影響: 
+
+Zscaler will be performing cloud software upgrade and maintenance activity for Zero Trust Branch (AMER region) cloud ZTB-US-M2, ZTB-US-M3, ZTB-US-M7&nbsp; to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp;&nbsp; Tue, 08 Dec 2026 03:30:00 UTC &nbsp; Duration: 4 hours&nbsp; No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a lim
+
+---
+
+## Datacenter Expansion Hong Kong IV (HKG4) - private.zscaler.com
+- 公開: Mon, 07 Dec 2026 04:44:55 GMT
+- ステータス: In Progress  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/private.zscaler.com/posts/33056
+- 影響: 
+
+As part of our regular expansion of capacity, we are adding ZPA Public Service Edge nodes to our new data center in Amer, Washington DC IV (WAS4) . If you restrict outbound firewall access, please ensure you have added the complete set of published IPs in the URL below https://config.zscaler.com/private.zscaler.com/zpa
+
+---
 
 ## Scheduled Maintenance Extended - zscloud.net
 - 公開: Sun, 06 Dec 2026 06:10:15 GMT
@@ -89,7 +119,7 @@ Zscaler has detected and is investigating an issue affecting the Data at Rest Sc
 
 ## ZTB-US-M4 Cloud Maintenance - ztb-us-m4
 - 公開: Thu, 03 Dec 2026 04:12:32 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/ztb-us-m4/posts/33011
 - 影響: 
 
@@ -129,7 +159,7 @@ The Zscaler Site Reliability Engineering team will be extending the scheduled ma
 
 ## Zero Trust Branch EMEA Region Cloud Upgrade and Maintenance - ztb-euc-m1
 - 公開: Wed, 02 Dec 2026 06:18:14 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/ztb-euc-m1/posts/32991
 - 影響: 
 
@@ -149,7 +179,7 @@ The Zscaler Site Reliability Engineering team will be performing an urgent maint
 
 ## ZTB-IN-M1 Cloud Maintenance - ztb-in-m1
 - 公開: Wed, 02 Dec 2026 06:15:57 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/ztb-in-m1/posts/32986
 - 影響: 
 
@@ -174,35 +204,5 @@ Zscaler is currently investigating reports of issues with its Zpatwo.net Cloud. 
 - 影響: Customers using IPSEC as traffic forwarding might have faced traffic related issues.
 
 Zscaler has detected an issue with its Amsterdam II, Zurich datacenter and is currently investigating the matter. If you’re currently experiencing any traffic impacting issues please failover to your secondary DC or any other alternate DC. For more information, please refer to the following support article. &nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). S
-
----
-
-## Reminder Notification for Upcoming New DCs and Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
-- 公開: Tue, 01 Dec 2026 00:32:32 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32961
-- 影響: 
-
-Dear Customer,&nbsp; In accordance with the&nbsp; Zscaler Service Continuity Policy and as previously announced via&nbsp; email notification and&nbsp; Trust&nbsp; on October 15,&nbsp;&nbsp;2026, we would like to remind you of the upcoming New DCs and expansions at the locations listed below. These would be available anytime on or after December 14, 2026. Please update your firewall policy rules and any upstream access lists to allow the new IP address ranges to avoid any service disruption. Regi
-
----
-
-## China Premium Access Shanghai Datacenter (Shanghai VI) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Mon, 30 Nov 2026 18:31:42 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32956
-- 影響: 
-
-Shanghai VI DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-01 13:00:00 UTC End Time: 2026-12-01 15:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-01 21:00 - 2026-12-01 23:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be obse
-
----
-
-## China Premium Access Beijing Datacenter (Beijing IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Mon, 30 Nov 2026 18:29:15 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32951
-- 影響: 
-
-Beijing IV DC network providers have advised emergency maintenance work as below. During the maintenance window, China Premium Access Services within these data centres may experience intermittent disconnections. Start Time: 2026-12-01 13:00:00 UTC End Time: 2026-12-01 15:00:00 UTC (Datacenter Local Time&nbsp; 2026-12-01 21:00 - 2026-12-01 23:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Provider advised maintenance. Impact During Maintenance: Intermittent connectivity might be obser
 
 ---
