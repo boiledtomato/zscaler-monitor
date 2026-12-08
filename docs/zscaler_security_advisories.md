@@ -1,11 +1,51 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-07 23:15 UTC  
+> 最終更新: 2026-12-08 23:18 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## Zero Trust Branch EMEA Region Cloud Upgrade and Maintenance - ztb-euc-m1
+- 公開: Tue, 08 Dec 2026 07:23:56 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/ztb-euc-m1/posts/33086
+- 影響: 
+
+Zscaler will be performing cloud software upgrade and maintenance activity for Zero Trust Branch (EMEA region) cloud ZTB-EUC-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Thu, 17 Dec 2026 01:00:00 UTC &nbsp; Duration: 4 hours&nbsp; No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact 
+
+---
+
+## ZTB-US-M4 Cloud Maintenance - ztb-us-m4
+- 公開: Tue, 08 Dec 2026 07:17:59 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/ztb-us-m4/posts/33081
+- 影響: 
+
+Zscaler will be performing cloud maintenance activity for ZTB-US-M4 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Fri, 11 Dec 2026 05:30:00 UTC &nbsp; Duration: 4 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
+
+---
+
+## ZTB-IN-M1 Cloud Maintenance - ztb-in-m1
+- 公開: Tue, 08 Dec 2026 07:13:43 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/ztb-in-m1/posts/33076
+- 影響: 
+
+Zscaler will be performing cloud maintenance activity for ZTB-IN-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Tue, 08 Dec 2026 12:30:00 UTC &nbsp; Duration: 4 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
+
+---
+
+## Deprecation of Enrollment for Outdated Zscaler Client Connector Releases [Update] - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net
+- 公開: Mon, 07 Dec 2026 00:00:00 GMT
+- ステータス:   カテゴリ: Advisory
+- URL: https://trust.zscaler.com/zscaler.net/posts/33071
+- 影響: 
+
+This Trust post updates the previously published notice:&nbsp; Deprecation of Enrollment for Outdated Zscaler Client Connector Releases . Running outdated versions of Zscaler Client Connector (ZCC) can expose organizations to security risks, prevent access to important bug fixes, and fall outside Zscaler support policies. To help ensure the best security, stability, and support experience, customers should upgrade to a supported ZCC version. For the current list of supported versions by platform
+
+---
 
 ## China Premium Access Shanghai Datacenter (Shanghai IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
 - 公開: Mon, 07 Dec 2026 17:51:04 GMT
@@ -33,7 +73,7 @@ Zscaler will be performing cloud software upgrade and maintenance activity for Z
 - URL: https://trust.zscaler.com/private.zscaler.com/posts/33056
 - 影響: 
 
-As part of our regular expansion of capacity, we are adding ZPA Public Service Edge nodes to our new data center in Amer, Washington DC IV (WAS4) . If you restrict outbound firewall access, please ensure you have added the complete set of published IPs in the URL below https://config.zscaler.com/private.zscaler.com/zpa
+As part of our regular expansion of capacity, we are adding ZPA Public Service Edge nodes to our new data center in APAC, Hong Kong IV (HKG4) . If you restrict outbound firewall access, please ensure you have added the complete set of published IPs in the URL below https://config.zscaler.com/private.zscaler.com/zpa
 
 ---
 
@@ -164,45 +204,5 @@ The Zscaler Site Reliability Engineering team will be extending the scheduled ma
 - 影響: 
 
 Zscaler will be performing cloud maintenance activity for ZTB-EUC-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; &nbsp; Thu, 03 Dec 2026 02:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and 
-
----
-
-## Urgent Maintenance - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Wed, 02 Dec 2026 06:14:36 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/32981
-- 影響: 
-
-The Zscaler Site Reliability Engineering team will be performing an urgent maintenance during which access to the Zscaler Management Portal for Partners and ZDX Admin Portal might not be available. This maintenance can take up to 30 minutes to complete. All logs will be collected and available after maintenance is completed. Please contact Zscaler Support if you have additional questions. Update - Wed, 02 Dec 2026 07:28:04 UTC This activity has been completed. Please contact Zscaler Support if y
-
----
-
-## ZTB-IN-M1 Cloud Maintenance - ztb-in-m1
-- 公開: Wed, 02 Dec 2026 06:15:57 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/ztb-in-m1/posts/32986
-- 影響: 
-
-Zscaler will be performing cloud maintenance activity for ZTB-IN-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Wed, 02 Dec 2026 12:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
-
----
-
-## ZPA Authentication Issue - zpatwo.net
-- 公開: Wed, 02 Dec 2026 04:35:29 GMT
-- ステータス: Resolved  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zpatwo.net/posts/32976
-- 影響: Customers may experience authentication issues with ZPA. Specifically, new users attempting to authenticate for the first time, as well as existing users who reach the re-authentication stage, may be unable to authenticate and may receive a 404 error. Currently connected users remain unaffected unless they are prompted to re-authenticate.
-
-Zscaler is currently investigating reports of issues with its Zpatwo.net Cloud. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Root Cause: Issue occurred due to a recent service update. Latest Update - Wed, 02 Dec 2026 05:13:00 UTC Zscaler has implemented the necessary measures 
-
----
-
-## Amsterdam II and Zurich I Data Center Issue - zscalertwo.net, zscalerthree.net
-- 公開: Wed, 02 Dec 2026 02:31:01 GMT
-- ステータス: Resolved  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscalertwo.net/posts/32971
-- 影響: Customers using IPSEC as traffic forwarding might have faced traffic related issues.
-
-Zscaler has detected an issue with its Amsterdam II, Zurich datacenter and is currently investigating the matter. If you’re currently experiencing any traffic impacting issues please failover to your secondary DC or any other alternate DC. For more information, please refer to the following support article. &nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). S
 
 ---

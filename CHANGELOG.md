@@ -1,6 +1,63 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-08 23:18 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Zero Trust Branch EMEA Region Cloud Upgrade and Maintenance - ztb-euc-m1
+- ## ZTB-US-M4 Cloud Maintenance - ztb-us-m4
+- ## ZTB-IN-M1 Cloud Maintenance - ztb-in-m1
+- ## Deprecation of Enrollment for Outdated Zscaler Client Connector Releases [Update] - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net
+**追加内容（抜粋）:**
+> - 公開: Tue, 08 Dec 2026 07:23:56 GMT
+> - ステータス: Upcoming  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/ztb-euc-m1/posts/33086
+> - 影響:
+> Zscaler will be performing cloud software upgrade and maintenance activity for Zero Trust Branch (EMEA region) cloud ZTB-EUC-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Thu, 17 Dec 2026 01:00:00 UTC &nbsp; Duration: 4 hours&nbsp; No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact
+> ...他 20 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-07 23:15 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-08 23:18 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2025
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2024
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-07T15:04Z | https://help.zscaler.com/zpa/release-upgrade-summary-2025
+> - 2026-12-07T15:04Z | https://help.zscaler.com/zpa/release-upgrade-summary-2024
+> - 2026-12-07T05:39Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> 最終更新: 2026-12-07T15:04Z
+> 最終更新: 2026-12-07T15:04Z
+> ...他 1 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-07 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-08 23:17 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2023
+**追加内容（抜粋）:**
+> - 2026-12-07T07:12Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> - 2026-12-07T04:26Z | https://help.zscaler.com/zia/release-upgrade-summary-2023
+> 最終更新: 2026-12-07T07:12Z
+> 最終更新: 2026-12-07T04:26Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-07 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-07 23:15 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)

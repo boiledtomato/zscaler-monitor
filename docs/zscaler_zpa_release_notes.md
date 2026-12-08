@@ -1,21 +1,21 @@
 # ZPA リリースノート
 
-> 最終更新: 2026-12-07 23:14 UTC  
+> 最終更新: 2026-12-08 23:18 UTC  
 > ソース: https://help.zscaler.com/zpa/release-notes
 
 ---
 
 # ZPA リリースノート ページ一覧 (sitemap)
 
+- 2026-12-07T15:04Z | https://help.zscaler.com/zpa/release-upgrade-summary-2025
+- 2026-12-07T15:04Z | https://help.zscaler.com/zpa/release-upgrade-summary-2024
+- 2026-12-07T05:39Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
 - 2026-12-05T17:05Z | https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
 - 2026-12-05T16:30Z | https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
 - 2026-12-04T14:10Z | https://help.zscaler.com/zpa/network-connector-release-summary-2026
 - 2026-12-04T12:50Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
-- 2026-12-04T11:04Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
-- 2026-12-02T06:49Z | https://help.zscaler.com/zpa/release-upgrade-summary-2025
 - 2026-11-27T17:50Z | https://help.zscaler.com/zpa/release-upgrade-summary-2020
 - 2026-11-26T22:30Z | https://help.zscaler.com/zpa/release-upgrade-summary-2021
-- 2026-09-29T13:30Z | https://help.zscaler.com/zpa/release-upgrade-summary-2024
 - 2026-08-19T14:50Z | https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2025
 - 2026-07-01T14:20Z | https://help.zscaler.com/zpa/release-upgrade-summary-2022
 - 2026-07-01T13:05Z | https://help.zscaler.com/zpa/release-upgrade-summary-2023
@@ -34,21 +34,21 @@
 - 2020-11-16T10:40Z | https://help.zscaler.com/zpa/app-connector-release-summary-2020
 - 2020-10-23T14:03Z | https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2020
 
+## https://help.zscaler.com/zpa/release-upgrade-summary-2025
+最終更新: 2026-12-07T15:04Z
+
+
+## https://help.zscaler.com/zpa/release-upgrade-summary-2024
+最終更新: 2026-12-07T15:04Z
+
+
+## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+最終更新: 2026-12-07T05:39Z
+
+
 ## https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
 最終更新: 2026-12-05T17:05Z
 
 
 ## https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
 最終更新: 2026-12-05T16:30Z
-
-
-## https://help.zscaler.com/zpa/network-connector-release-summary-2026
-最終更新: 2026-12-04T14:10Z
-
-
-## https://help.zscaler.com/zpa/app-connector-release-summary-2026
-最終更新: 2026-12-04T12:50Z
-
-
-## https://help.zscaler.com/zpa/release-upgrade-summary-2026
-最終更新: 2026-12-04T11:04Z
