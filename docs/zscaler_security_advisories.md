@@ -1,11 +1,51 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-08 23:18 UTC  
+> 最終更新: 2026-12-09 23:14 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## Tel Aviv II (TLV2) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- 公開: Wed, 09 Dec 2026 21:41:02 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33106
+- 影響: 
+
+Zscaler will be performing hardware maintenance in the Tel Aviv II (TLV2) Datacenter. Maintenance window Start: 2026-12-11 21:00 IST End: 2026-12-12 01:00 IST (i.e. 2026-12-11 19:00 - 2026-12-11 23:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+
+---
+
+## Bogota II Data Center online - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- 公開: Wed, 09 Dec 2026 18:34:01 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33101
+- 影響: 
+
+Dear Zscaler Customer, You are receiving this notice in accordance with the&nbsp; Zscaler Service Continuity Policy . As part of our effort to enhance our Security Cloud’s robustness and performance, Zscaler is bringing online a new Bogota II (BOG2) data center. This facility will not be added to the public resolution service (Auto Geo Proximity).&nbsp; What if I have more questions?&nbsp; Contact Zscaler Support via the “Support” link at the top-right of the Zscaler Administration U.I page. Or 
+
+---
+
+## Milan III Datacenter Issue - zscloud.net
+- 公開: Wed, 09 Dec 2026 09:31:33 GMT
+- ステータス: Resolved  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zscloud.net/posts/33096
+- 影響: Customers may encounter disconnections, periods of slowness or increased latency.
+
+Zscaler has detected an issue with its Milan III datacenter and is currently investigating the matter. If you’re currently experiencing any traffic impacting issues please failover to your secondary DC or any other alternate DC. For more information, please refer to the following support article. &nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status chang
+
+---
+
+## Datacenter Expansion Osaka II (OSA2) - zpatwo.net
+- 公開: Wed, 09 Dec 2026 02:34:42 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zpatwo.net/posts/33091
+- 影響: 
+
+As part of our regular expansion of capacity, we are adding ZPA Public Service Edge nodes to our new data center in Osaka II (OSA2). If you restrict outbound firewall access, please ensure you have added the complete set of published IPs in the URL below https://config.zscaler.com/zpatwo.net/zpa Update - Wed, 09 Dec 2026 22:22:09 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
+
+---
 
 ## Zero Trust Branch EMEA Region Cloud Upgrade and Maintenance - ztb-euc-m1
 - 公開: Tue, 08 Dec 2026 07:23:56 GMT
@@ -49,7 +89,7 @@ This Trust post updates the previously published notice:&nbsp; Deprecation of En
 
 ## China Premium Access Shanghai Datacenter (Shanghai IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
 - 公開: Mon, 07 Dec 2026 17:51:04 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/33066
 - 影響: 
 
@@ -127,7 +167,7 @@ Zscaler will be performing hardware maintenance in the Dubai I (DXB1) Datacenter
 
 ---
 
-## Reporting and Logging Issue - zscaler.net
+## Reporting and Logging Issue - zscaler.net, zscloud.net
 - 公開: Fri, 04 Dec 2026 12:08:27 GMT
 - ステータス: Resolved  カテゴリ: Recent incident
 - URL: https://trust.zscaler.com/zscaler.net/posts/33026
@@ -164,45 +204,5 @@ Zscaler has detected and is investigating an issue affecting the Data at Rest Sc
 - 影響: 
 
 Zscaler will be performing cloud maintenance activity for ZTB-US-M4 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Thu, 03 Dec 2026 07:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
-
----
-
-## Additions to Zscaler Hub IP Address Ranges - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, zdxcloud.net
-- 公開: Thu, 03 Dec 2026 00:10:29 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/33006
-- 影響: 
-
-Dear Zscaler Customer, In accordance with&nbsp; Zscaler Service Continuity Policy and per email notification sent on&nbsp; December 2, 2026 , we would like to notify you of the additions to the Zscaler Hub IP Addresses as listed below. These would be effective anytime on or after January 31, 2027; 60 days or more from the date the first email notification is sent. Please update your firewall policy rules and any upstream Access Control Lists (ACLs) to allow the new IP address ranges to avoid any
-
----
-
-## Upcoming Service Location Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
-- 公開: Thu, 03 Dec 2026 00:01:41 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/33001
-- 影響: 
-
-Dear Zscaler Customer, In accordance with&nbsp; Zscaler Service Continuity Policy and per email notification sent on&nbsp; December 2, 2026 , we would like to notify you of the upcoming expansions at the service locations listed below. These would be available anytime on or after January 31, 2027; 60 days or more from the date the first email notification is sent. Please update your firewall policy rules and any upstream Access Control Lists (ACLs) to allow the new IP address ranges to avoid any
-
----
-
-## Scheduled Maintenance Extended for Chicago, New York III Datacenters - zscalerthree.net
-- 公開: Wed, 02 Dec 2026 08:10:07 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscalerthree.net/posts/32996
-- 影響: 
-
-The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance for Chicago, New York III datacenters by 3 hours. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Please contact Zscaler Support if you have additional questions. Update - Wed, 02 Dec 2026 09:49:38 UTC This activity has been completed. Please contact Zscaler Support if you have additional questions.
-
----
-
-## Zero Trust Branch EMEA Region Cloud Upgrade and Maintenance - ztb-euc-m1
-- 公開: Wed, 02 Dec 2026 06:18:14 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/ztb-euc-m1/posts/32991
-- 影響: 
-
-Zscaler will be performing cloud maintenance activity for ZTB-EUC-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; &nbsp; Thu, 03 Dec 2026 02:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and 
 
 ---

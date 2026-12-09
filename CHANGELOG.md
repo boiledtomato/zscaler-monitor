@@ -1,6 +1,45 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-09 23:14 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Tel Aviv II (TLV2) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- ## Bogota II Data Center online - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- ## Milan III Datacenter Issue - zscloud.net
+- ## Datacenter Expansion Osaka II (OSA2) - zpatwo.net
+- ## Reporting and Logging Issue - zscaler.net, zscloud.net
+**追加内容（抜粋）:**
+> - 公開: Wed, 09 Dec 2026 21:41:02 GMT
+> - ステータス: Upcoming  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscaler.net/posts/33106
+> - 影響:
+> Zscaler will be performing hardware maintenance in the Tel Aviv II (TLV2) Datacenter. Maintenance window Start: 2026-12-11 21:00 IST End: 2026-12-12 01:00 IST (i.e. 2026-12-11 19:00 - 2026-12-11 23:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+> ...他 20 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-08 23:18 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-09 23:14 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/app-connector-release-summary-2026
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-08T15:39Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
+> - 2026-12-08T13:44Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> 最終更新: 2026-12-08T15:39Z
+> 最終更新: 2026-12-08T13:44Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-08 23:18 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-08 23:18 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
