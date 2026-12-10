@@ -1,11 +1,41 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-09 23:14 UTC  
+> 最終更新: 2026-12-10 23:15 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## Rio de Janeiro I (RIO1) Critical Datacenter Network Maintenance - zscalertwo.net, zscloud.net
+- 公開: Thu, 10 Dec 2026 15:51:41 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscalertwo.net/posts/33121
+- 影響: 
+
+Zscaler will be performing hardware maintenance in the Rio de Janeiro I (RIO1) Datacenter. Maintenance window Start: 2026-12-14 18:00 BRT End: 2026-12-14 21:00 BRT (i.e. 2026-12-14 21:00 - 2026-12-15 00:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+
+---
+
+## Trust Portal Scheduled Maintenance - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net, app.zsdpc.net, app.eu.zsdpc.net, zscalerrisk.net, admin.zscaleranalytics.net, zslogin.net, app.avalor.io, app.eu.avalor.io, app.aps.avalor.io, zseclipse.net, zsaiguard.net, app.in.zsdpc.net, ai-console.zscaler.com
+- 公開: Thu, 10 Dec 2026 05:30:36 GMT
+- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscaler.net/posts/33116
+- 影響: 
+
+The Zscaler Trust Portal will be undergoing scheduled maintenance from Tuesday, December 15, 05:30 to 06:30 UTC. During this window, the following services will be unavailable: ZIdentity Login to the trust portal Sign-In and Sign-Up Forgot Password Subscriptions Profile Edit Content Updates Public content on the portal will remain available in read-only mode. However, intermittent issues may occur during the maintenance window. Action required: All active sessions will be terminated when the mai
+
+---
+
+## Zscaler update on CVE-2026-142748 (NemesIIS) in Microsoft IIS and ASP.NET Framework - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net, app.zsdpc.net, app.eu.zsdpc.net, zpabeta.net, zsdkone.net, zscalerrisk.net, admin.zscaleranalytics.net, zslogin.net, app.avalor.io, app.eu.avalor.io, app.aps.avalor.io, ztb-us-m2, ztb-us-m3 (beta), ztb-us-m4, ztb-us-m7, ztb-euc-m1, ztb-in-m1, pulsar, quasar, prod3, prod4, prod5, prod6, zseclipse.net, zsaiguard.net, app.in.zsdpc.net, ai-console.zscaler.com
+- 公開: Thu, 10 Dec 2026 00:00:00 GMT
+- ステータス:   カテゴリ: Advisory
+- URL: https://trust.zscaler.com/zscaler.net/posts/33111
+- 影響: 
+
+Zscaler is aware of&nbsp; CVE-2026-142748 ,&nbsp;NemesIIS Flaw in Microsoft IIS and ASP.NET Framework. This vulnerability does not impact Zscaler Cloud Platforms or distributed software using Zscaler OS (ZSOS) or Red Hat Linux.&nbsp; Our Security and Engineering teams are still investigating potential impact of NemesIIS and associated downstream dependencies. We will update this post as new information emerges. Separately, Zscaler recommends that customers who run Microsoft IIS and ASP.NET Frame
+
+---
 
 ## Tel Aviv II (TLV2) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
 - 公開: Wed, 09 Dec 2026 21:41:02 GMT
@@ -159,7 +189,7 @@ Zscaler will be performing hardware maintenance in the London V (LON5) Datacente
 
 ## Dubai I (DXB1) Critical Datacenter Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
 - 公開: Fri, 04 Dec 2026 18:07:58 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Cancelled  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/zscaler.net/posts/33031
 - 影響: 
 
@@ -174,35 +204,5 @@ Zscaler will be performing hardware maintenance in the Dubai I (DXB1) Datacenter
 - 影響: Customers may encounter intermittent 503/504 error pop-ups when running queries, including in Web Insights and Firewall Insights, even though the queries complete successfully and return valid results.
 
 Zscaler has detected an issue affecting Reporting and Logging on the zscaler.net cloud. Customers may encounter intermittent 503/504 error pop-ups when running queries, including in Web Insights and Firewall Insights, even though the queries complete successfully and return valid results. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and addition
-
----
-
-## Hong Kong IV Data Center online - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Thu, 03 Dec 2026 22:59:01 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/33021
-- 影響: 
-
-Dear Zscaler Customer, You are receiving this notice in accordance with the&nbsp; Zscaler Service Continuity Policy . As part of our effort to enhance our Security Cloud’s robustness and performance, Zscaler will be bringing online a new Hong Kong IV (HKG4) data center. This facility will be added to the public resolution service (Auto Geo Proximity) on December 4, 2026. What if I have more questions?&nbsp; Contact Zscaler Support via the “Support” link at the top-right of the Zscaler Administra
-
----
-
-## Data at Rest Scanning Issue - zscloud.net
-- 公開: Thu, 03 Dec 2026 22:12:40 GMT
-- ステータス: Resolved  カテゴリ: Recent incident
-- URL: https://trust.zscaler.com/zscloud.net/posts/33016
-- 影響: Customers may experience delays or failures in Data at Rest Scanning for Microsoft SaaS applications, which could impact the ability to apply DLP policy rules on data at rest.
-
-Zscaler has detected and is investigating an issue affecting the Data at Rest Scanning service on its zscloud.net Cloud. During this time, some customers may experience delays or failures in Data at Rest Scanning for Microsoft SaaS applications, which could impact the ability to apply DLP policy rules on data at rest. We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP
-
----
-
-## ZTB-US-M4 Cloud Maintenance - ztb-us-m4
-- 公開: Thu, 03 Dec 2026 04:12:32 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/ztb-us-m4/posts/33011
-- 影響: 
-
-Zscaler will be performing cloud maintenance activity for ZTB-US-M4 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Thu, 03 Dec 2026 07:30:00 UTC &nbsp; Duration: 2 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
 
 ---

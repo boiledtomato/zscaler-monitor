@@ -1,6 +1,38 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-10 23:15 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Rio de Janeiro I (RIO1) Critical Datacenter Network Maintenance - zscalertwo.net, zscloud.net
+- ## Trust Portal Scheduled Maintenance - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net, app.zsdpc.net, app.eu.zsdpc.net, zscalerrisk.net, admin.zscaleranalytics.net, zslogin.net, app.avalor.io, app.eu.avalor.io, app.aps.avalor.io, zseclipse.net, zsaiguard.net, app.in.zsdpc.net, ai-console.zscaler.com
+- ## Zscaler update on CVE-2026-142748 (NemesIIS) in Microsoft IIS and ASP.NET Framework - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net, app.zsdpc.net, app.eu.zsdpc.net, zpabeta.net, zsdkone.net, zscalerrisk.net, admin.zscaleranalytics.net, zslogin.net, app.avalor.io, app.eu.avalor.io, app.aps.avalor.io, ztb-us-m2, ztb-us-m3 (beta), ztb-us-m4, ztb-us-m7, ztb-euc-m1, ztb-in-m1, pulsar, quasar, prod3, prod4, prod5, prod6, zseclipse.net, zsaiguard.net, app.in.zsdpc.net, ai-console.zscaler.com
+**追加内容（抜粋）:**
+> - 公開: Thu, 10 Dec 2026 15:51:41 GMT
+> - ステータス: Upcoming  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscalertwo.net/posts/33121
+> - 影響:
+> Zscaler will be performing hardware maintenance in the Rio de Janeiro I (RIO1) Datacenter. Maintenance window Start: 2026-12-14 18:00 BRT End: 2026-12-14 21:00 BRT (i.e. 2026-12-14 21:00 - 2026-12-15 00:00 UTC) During the maintenance, traffic will failover to redundant devices in the same datacenter. However, intermittent connections and connection reestablishment may be observed.
+> ...他 14 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-09 23:14 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-10 23:15 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-09T03:12Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-12-09T03:12Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-08 23:17 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-09 23:14 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
