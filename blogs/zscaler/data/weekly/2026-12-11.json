@@ -1,0 +1,84 @@
+{
+ "friday": "2026-12-11",
+ "since": "2026-12-04",
+ "until": "2026-12-10",
+ "products": {
+  "zcc": {
+   "name": "Zscaler Client Connector（ZCC）",
+   "entries": [],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026"
+   ]
+  },
+  "zia": {
+   "name": "Zscaler Internet Access（ZIA）",
+   "entries": [],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zia/release-upgrade-summary-2026"
+   ]
+  },
+  "zpa": {
+   "name": "Zscaler Private Access（ZPA）",
+   "entries": [
+    {
+     "date": "2026-12-07",
+     "category": "Feature in Limited Availability",
+     "title": "Enforce Policies Based on FQDN and Server IP Address in Application Segments",
+     "text": "When adding or editing an application segment, you can enable the FQDN-to-IP Policy Evaluation option that forces all Microtunnels (M-Tunnels) to undergo dual evaluation—first for the FQDN, and then for the resolved IP address. When the evaluation is complete, the most relevant policy is applied. If disabled, the second evaluation for the resolved IP address is not performed.\nThis feature is available with the Segmentation add-on. To learn more, contact your Zscaler Account team.\nThis option is disabled by default. Enabling this option can have a slight impact on performance due to M-Tunnels undergoing a dual evaluation, and might result in longer access times for applications.\nTo learn more, see Configuring Defined Application Segments.",
+     "links": [
+      "https://help.zscaler.com/zpa/configuring-defined-application-segments"
+     ],
+     "anchor": "id-1532455",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-07",
+     "category": "Feature in Limited Availability",
+     "title": "Script Session Command",
+     "text": "Private Access (ZPA) has a Script session command for App Connectors that allows you to run scripts set up by Zscaler. This script provides efficiency with daily tasks without requiring a manual command set up with a virtual machine.\nTo learn more, see Accessing and Viewing Support Information.",
+     "links": [
+      "https://help.zscaler.com/zpa/accessing-and-viewing-support-information"
+     ],
+     "anchor": "id-1542195",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zpa/app-connector-release-summary-2026",
+    "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026"
+   ]
+  },
+  "zdx": {
+   "name": "Zscaler Digital Experience（ZDX）",
+   "entries": [
+    {
+     "date": "2026-12-09",
+     "category": "Release Available: ZDX Module 4.9.1.24 for Windows",
+     "title": "ZDX Module 4.9.1.24 Enhancements and Fixes",
+     "text": "Adds support for Unified Gateway, enabling Cloud Path visualization and hop-by-hop traceroute metrics.\nZDX requires Zscaler Client Connector version 4.4 or higher to ensure compatibility with legacy modules.\nUpgrade to OpenSSL 3.x to improve security posture and add FIPS-140-3 support.",
+     "links": [],
+     "anchor": "id-1547896",
+     "page": "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zdx/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026"
+   ]
+  }
+ }
+}
