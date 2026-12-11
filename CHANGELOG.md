@@ -1,6 +1,64 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-11 23:16 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Amsterdam II Datacenter Scheduled Maintenance - Service Expansion  - zscaler.net
+- ## Mumbai VI Datacenter Scheduled Maintenance - Service Expansion  - zscaler.net, zscalerthree.net
+- ## Scheduled Maintenance Extended - APAC Region - zscalertwo.net
+- ## Scheduled Maintenance Extended - AMER Region - zscalerthree.net
+- ## ZPA Privileged Remote access Maintenance  - private.zscaler.com
+- ## Urgent Maintenance : ZIdentity Service Upgrade - zslogin.net
+- ## Scheduled Maintenance Extended - EMEA Region - zscalerthree.net
+- ## Zscaler update on CVE-2026-142748 (NemesIIS) in ASP.NET Framework and CVE-2026-105519 in Microsoft IIS - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net, app.zsdpc.net, app.eu.zsdpc.net, zpabeta.net, zsdkone.net, zscalerrisk.net, admin.zscaleranalytics.net, zslogin.net, app.avalor.io, app.eu.avalor.io, app.aps.avalor.io, ztb-us-m2, ztb-us-m3 (beta), ztb-us-m4, ztb-us-m7, ztb-euc-m1, ztb-in-m1, pulsar, quasar, prod3, prod4, prod5, prod6, zseclipse.net, zsaiguard.net, app.in.zsdpc.net, ai-console.zscaler.com
+**追加内容（抜粋）:**
+> - 公開: Fri, 11 Dec 2026 21:41:25 GMT
+> - ステータス: Upcoming  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/zscaler.net/posts/33156
+> - 影響:
+> Zscaler will be expanding its global data center footprint and performing maintenance at our&nbsp;Amsterdam II&nbsp;(AMS2) data center. We expect minimal to no impact to services during the maintenance window.&nbsp; Please update your firewall policy rules and any upstream Access Control Lists to allow all IP addresses for this DC For more information, please visit: https://config.zscaler.com/zscaler.net/cenr Maintenance Window: Start time is December 16, 10:30 am PST (December 16, 18:30 UTC) En
+> ...他 25 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-10 23:15 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-11 23:16 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+- ## https://help.zscaler.com/zpa/network-connector-release-summary-2026
+- ## https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+- ## https://help.zscaler.com/zpa/app-connector-release-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-10T12:15Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> - 2026-12-10T12:10Z | https://help.zscaler.com/zpa/network-connector-release-summary-2026
+> - 2026-12-09T16:11Z | https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+> - 2026-12-09T16:04Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
+> - 2026-12-09T15:56Z | https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
+> ...他 5 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-09 23:14 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-11 23:16 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-11T00:31Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-12-11T00:31Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-10 23:15 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-10 23:15 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
