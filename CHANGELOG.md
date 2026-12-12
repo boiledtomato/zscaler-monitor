@@ -1,6 +1,50 @@
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
+## 2026-12-12 23:13 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- ## Cloud NSS Issue - zscalertwo.net
+- ## Scheduled Maintenance Extended - zscalertwo.net
+- ## Shanghai II Datacenter Issue - zscalerthree.net
+**追加内容（抜粋）:**
+> - 公開: Sat, 12 Dec 2026 11:13:00 GMT
+> - ステータス: Monitoring  カテゴリ: Recent incident
+> - URL: https://trust.zscaler.com/zscalertwo.net/posts/33171
+> - 影響: A subset of customers across Zscalertwo.net cloud might experience disruption in Cloud NSS web and firewall log delivery to their configured SIEMs.
+> Zscaler has detected an issue with its Cloud NSS service on zscalertwo.net Cloud.&nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Latest Update - Sat, 12 Dec 2026 21:52:19 UTC Zscaler has taken the necessary steps to mitigate the issue affecting NSS log delivery. The incide
+> ...他 14 件
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-11 23:16 UTC~~
+> ~~> ソース: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-12 23:13 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-11T14:38Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> 最終更新: 2026-12-11T14:38Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-11 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zpa/release-notes~~
+> ~~---~~
+
+---
+## 2026-12-12 23:13 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**追加内容（抜粋）:**
+> - 2026-12-11T08:40Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> 最終更新: 2026-12-11T08:40Z
+**削除内容（抜粋）:**
+> ~~> 最終更新: 2026-12-11 23:16 UTC~~
+> ~~> ソース: https://help.zscaler.com/zia/release-notes~~
+> ~~---~~
+
+---
 ## 2026-12-11 23:16 UTC — セキュリティアドバイザリ
 
 ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)

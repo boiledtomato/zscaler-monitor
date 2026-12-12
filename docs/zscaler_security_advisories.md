@@ -1,11 +1,41 @@
 # セキュリティアドバイザリ
 
-> 最終更新: 2026-12-11 23:16 UTC  
+> 最終更新: 2026-12-12 23:13 UTC  
 > ソース: https://trust.zscaler.com/
 
 ---
 
 # Zscaler Trust - インシデント/アドバイザリ RSS
+
+## Cloud NSS Issue - zscalertwo.net
+- 公開: Sat, 12 Dec 2026 11:13:00 GMT
+- ステータス: Monitoring  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zscalertwo.net/posts/33171
+- 影響: A subset of customers across Zscalertwo.net cloud might experience disruption in Cloud NSS web and firewall log delivery to their configured SIEMs.
+
+Zscaler has detected an issue with its Cloud NSS service on zscalertwo.net Cloud.&nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status changes and additional details will be posted there as they become available. Latest Update - Sat, 12 Dec 2026 21:52:19 UTC Zscaler has taken the necessary steps to mitigate the issue affecting NSS log delivery. The incide
+
+---
+
+## Scheduled Maintenance Extended - zscalertwo.net
+- 公開: Sat, 12 Dec 2026 06:02:04 GMT
+- ステータス: Completed  カテゴリ: Scheduled maintenance
+- URL: https://trust.zscaler.com/zscalertwo.net/posts/33166
+- 影響: 
+
+The Zscaler Site Reliability Engineering team will be extending the scheduled maintenance on zscalertwo.net cloud by 5 hours. During this extended maintenance window the ZIA Admin Portal, including policy management and reporting access, and new user authentication should be successful. As part of our standard maintenance process, all logs will be collected and available after maintenance has been completed. Update - Sat, 12 Dec 2026 12:22:20 UTC This activity has been completed. Please contact 
+
+---
+
+## Shanghai II Datacenter Issue - zscalerthree.net
+- 公開: Sat, 12 Dec 2026 01:03:59 GMT
+- ステータス: Resolved  カテゴリ: Recent incident
+- URL: https://trust.zscaler.com/zscalerthree.net/posts/33161
+- 影響: Customers forwarding traffic to the Shanghai II (SHA2) data center might face authentication and policy enforcement issues.
+
+Zscaler has detected an issue with its Shanghai II datacenter and is currently investigating the matter. If you’re currently experiencing any traffic impacting issues please failover to your secondary DC or any other alternate DC. For more information, please refer to the following support article. &nbsp; We will continue to provide updates here as the investigation progresses. For detailed updates, please check the Service Status section in your Zscaler customer support portal (CSP). Status cha
+
+---
 
 ## Amsterdam II Datacenter Scheduled Maintenance - Service Expansion  - zscaler.net
 - 公開: Fri, 11 Dec 2026 21:41:25 GMT
@@ -49,7 +79,7 @@ The Zscaler Site Reliability Engineering team will be extending the scheduled ma
 
 ## ZPA Privileged Remote access Maintenance  - private.zscaler.com
 - 公開: Fri, 11 Dec 2026 07:11:00 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
+- ステータス: Completed  カテゴリ: Scheduled maintenance
 - URL: https://trust.zscaler.com/private.zscaler.com/posts/33136
 - 影響: 
 
@@ -174,35 +204,5 @@ Zscaler will be performing cloud maintenance activity for ZTB-US-M4 to deliver c
 - 影響: 
 
 Zscaler will be performing cloud maintenance activity for ZTB-IN-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp; Tue, 08 Dec 2026 12:30:00 UTC &nbsp; Duration: 4 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperat
-
----
-
-## Deprecation of Enrollment for Outdated Zscaler Client Connector Releases [Update] - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net
-- 公開: Mon, 07 Dec 2026 00:00:00 GMT
-- ステータス:   カテゴリ: Advisory
-- URL: https://trust.zscaler.com/zscaler.net/posts/33071
-- 影響: 
-
-This Trust post updates the previously published notice:&nbsp; Deprecation of Enrollment for Outdated Zscaler Client Connector Releases . Running outdated versions of Zscaler Client Connector (ZCC) can expose organizations to security risks, prevent access to important bug fixes, and fall outside Zscaler support policies. To help ensure the best security, stability, and support experience, customers should upgrade to a supported ZCC version. For the current list of supported versions by platform
-
----
-
-## China Premium Access Shanghai Datacenter (Shanghai IV) Network Maintenance - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net
-- 公開: Mon, 07 Dec 2026 17:51:04 GMT
-- ステータス: Completed  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/zscaler.net/posts/33066
-- 影響: 
-
-Shanghai IV DC network providers have scheduled supplier interconnectivity port maintenance to improve overall service quality and network stability. During the maintenance window, some customers using China Premium Access services may experience intermittent connectivity disruptions. Start Time:&nbsp; 2026/12/09 16:00 (UTC)&nbsp; End Time: 2026/12/09 19:00 (UTC)&nbsp; (Datacenter Local Time&nbsp; 2026-12-10 00:00 - 2026-12-10 03:00 China Standard Time (UTC+8:00)) Reason of Maintenance: Schedule
-
----
-
-## Zero Trust Branch AMER Region Cloud Upgrade and Maintenance - ztb-us-m2, ztb-us-m3 (beta), ztb-us-m7
-- 公開: Mon, 07 Dec 2026 15:55:54 GMT
-- ステータス: Upcoming  カテゴリ: Scheduled maintenance
-- URL: https://trust.zscaler.com/ztb-us-m2/posts/33061
-- 影響: 
-
-Zscaler will be performing cloud software upgrade and maintenance activity for Zero Trust Branch (AMER region) cloud ZTB-US-M2, ZTB-US-M3, ZTB-US-M7&nbsp; to deliver continued improvements in performance, stability, and security. Maintenance window: &nbsp;&nbsp; Tue, 08 Dec 2026 03:30:00 UTC &nbsp; Duration: 4 hours&nbsp; No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a lim
 
 ---
