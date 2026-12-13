@@ -1,37 +1,35 @@
 # ZIA リリースノート
 
-> 最終更新: 2026-12-12 23:13 UTC  
-> ソース: https://help.zscaler.com/zia/release-notes
+最終更新日時: 2026-12-13T23:15:39 UTC
+
+ソースURL: https://help.zscaler.com/zia/release-notes
 
 ---
 
-# ZIA リリースノート ページ一覧 (sitemap)
+Release Notes
 
-- 2026-12-11T08:40Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
-- 2026-12-07T04:26Z | https://help.zscaler.com/zia/release-upgrade-summary-2023
-- 2026-12-02T06:28Z | https://help.zscaler.com/zia/release-upgrade-summary-2025
-- 2026-12-02T06:26Z | https://help.zscaler.com/zia/release-upgrade-summary-2024
-- 2026-12-02T06:20Z | https://help.zscaler.com/zia/release-upgrade-summary-2021
-- 2026-12-02T06:20Z | https://help.zscaler.com/zia/release-upgrade-summary-2019
-- 2026-12-02T06:19Z | https://help.zscaler.com/zia/release-upgrade-summary-2022
-- 2026-12-02T06:19Z | https://help.zscaler.com/zia/release-upgrade-summary-2020
-- 2026-10-26T09:35Z | https://help.zscaler.com/zia/zscaler-endpoint-dlp-release-summary-2026
-
-## https://help.zscaler.com/zia/release-upgrade-summary-2026
-最終更新: 2026-12-11T08:40Z
-
-
-## https://help.zscaler.com/zia/release-upgrade-summary-2023
-最終更新: 2026-12-07T04:26Z
-
-
-## https://help.zscaler.com/zia/release-upgrade-summary-2025
-最終更新: 2026-12-02T06:28Z
-
-
-## https://help.zscaler.com/zia/release-upgrade-summary-2024
-最終更新: 2026-12-02T06:26Z
-
-
-## https://help.zscaler.com/zia/release-upgrade-summary-2021
-最終更新: 2026-12-02T06:20Z
+Internet & SaaS (ZIA) Release Notes
+Internet & SaaS Service Release Notes
+Zscaler Endpoint DLP Release Notes
+Microsegmentation Release Notes
+Private Access (ZPA) Release Notes
+Digital Experience Monitoring (ZDX) Release Notes
+Workflow Automation Release Notes
+Data Security Posture Management (DSPM) Release Notes
+Zscaler Client Connector Release Notes
+Zero Trust Cloud Release Notes
+Zscaler Cellular Release Notes
+Zero Trust Branch Release Notes
+Unified Vulnerability Management (UVM) Release Notes
+Asset Exposure Management (AEM) Release Notes
+Agentic SOC Release Notes
+Identity Protection Release Notes
+Deception Release Notes
+Breach Predictor Release Notes
+External Attack Surface Management (EASM) Release Notes
+Risk360 Release Notes
+Business Insights Release Notes
+Authentication Service Release Notes
+AI Asset Management Release Notes
+Secure Access to AI Apps Release Notes
+Secure AI Apps & Infrastructure Release Notes

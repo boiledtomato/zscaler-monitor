@@ -1,3 +1,43 @@
+## 2026-12-13T23:15:52 UTC - ZIA リリースノート
+
+ソース: https://help.zscaler.com/zia/release-notes
+
+ナビゲーションメニューにAgentic SOC、AI Asset Management、Secure AI Apps & Infrastructureなど新カテゴリが追加されています。
+
+---
+
+## 2026-12-13T23:15:52 UTC - ZPA リリースノート
+
+ソース: https://help.zscaler.com/zpa/release-notes
+
+ナビゲーションメニューの構成変更。MicrosegmentationリリースノートやAgentic SOCリリースノートなど新製品カテゴリが追加されています。
+
+---
+
+## 2026-12-13T23:15:52 UTC - ZDX リリースノート
+
+ソース: https://help.zscaler.com/zdx/release-notes
+
+Release Upgrade Summary (2026)が最上位に追加されています。その他新製品カテゴリ（Agentic SOC、AI Asset Management等）が追加されています。
+
+---
+
+## 2026-12-13T23:15:52 UTC - セキュリティアドバイザリ
+
+ソース: https://trust.zscaler.com/
+
+2026年12月15日 05:30-06:30 UTCにZscaler Trust Portalのスケジュールメンテナンスが予定されています。現在全サービスが正常稼働中。トランザクション処理数: 2,711,689/秒。
+
+---
+
+## 2026-12-13T23:15:52 UTC - 製品アップデート
+
+ソース: https://www.zscaler.com/products
+
+製品ポートフォリオページのコンテンツ更新。Zero Trust Branch、Endpoint Context（new）、Zscaler Cellularなどの製品情報が更新されています。
+
+---
+
 ## 2026-11-24T23:16:00Z - ZIA リリースノート
 
 ソース: https://help.zscaler.com/zia/release-notes
