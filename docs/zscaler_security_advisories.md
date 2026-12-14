@@ -1,51 +1,33 @@
 # セキュリティアドバイザリ
 
-最終更新日時: 2026-12-13T23:15:39 UTC
-
+最終更新日時: 2026-12-14T23:14:40 UTC
 ソースURL: https://trust.zscaler.com/
 
 ---
 
-The Zscaler Trust Portal will be undergoing scheduled maintenance from Tuesday, December 15, 05:30 to 06:30 UTC and may be temporarily unavailable during the maintenance window. More details can be found here.
-
-TRUST
-TRUST
-CloudZIA - zscaler.net
-ZIA (5)ZPA (3)ZDX (1)Zero Trust Branch (ZTB) (12)ZSDK (1)ZPC (2)Z-DSPM (3)Risk360 (1)Business Insights (1)Authentication Service (1)Security Operations Platform (3)AI Protect (3)
-SupportRSSSign InSubscribe
-SupportRSSSign InSubscribe
-Cloud OverviewCloud StatusMaintenanceIncidentsAdvisories
-
-Notifications
-
-URL Categories
-Privacy
-Cloud Apps
-Unified Vulnerability Management 
-Data Center MapFAQ
 All Zscaler Services are functional
 
 All zscaler services are currently online.
 
 Transactions Processed
 0
-444 K
-889 K
-1.3 M
-1.8 M
-2.2 M
-2.7 M
-3.1 M
-3.6 M
-4 M
-2,711,689
+1.2 M
+2.4 M
+3.7 M
+4.9 M
+6.1 M
+7.3 M
+8.6 M
+9.8 M
+11 M
+7,012,945
 per second
 
-6.5 M
+5.9 M
 
 Daily Peak
 
-247.3 B
+229.4 B
 
 Last Day
 
@@ -59,19 +41,19 @@ Last Year
 
 Policies Enforced
 0
-90 K
-180 K
-270 K
-360 K
-450 K
-198,752
+140 K
+280 K
+420 K
+560 K
+700 K
+338,967
 per second
 
-481.9 K
+391.1 K
 
 Daily Peak
 
-18.7 B
+17.5 B
 
 Last Day
 
@@ -85,20 +67,20 @@ Last Year
 
 Threats Blocked
 0
-833
-1.7 K
-2.5 K
-3.3 K
-4.2 K
-5 K
-3,916
+1.5 K
+3 K
+4.5 K
+6 K
+8 K
+9 K
+6,989
 per second
 
-11.2 K
+5.9 K
 
 Daily Peak
 
-337 M
+316.2 M
 
 Last Day
 
@@ -111,10 +93,3 @@ Last Month
 Last Year
 
 Zscaler provides transparency around service availability and changes to our customers. Please refer to Zscaler’s service continuity customer notification policy for details.
-
-Any Questions? Leave us feedback: trust-feedback@zscaler.com
-. Zscaler uses cookies, pixels, and other tools to collect information you provide to us and to capture and record your interaction with our site. We use this information to enhance site navigation, personalize content, analyze your use of our website, and assist in our marketing efforts and customer service. To deliver the best experience and to assist with our efforts, Zscaler social media, advertising, analytics, and hosting service providers may have access to the information that you provide to us. By clicking "Accept All," you consent to our collection, use, and disclosure of such information and to our Terms of Service. For more information about our data processing practices, please see our Privacy Policy.
-Zscaler uses cookies, pixels, and other tools to collect information you provide to us and to capture and record your interaction with our site. We use this information to enhance site navigation, personalize content, analyze your use of our website, and assist in our marketing efforts and customer service. To deliver the best experience and to assist with our efforts, Zscaler social media, advertising, analytics, and hosting service providers may have access to the information that you provide to us. By clicking "Accept All," you consent to our collection, use, and disclosure of such information and to our Terms of Service. For more information about our data processing practices, please see our Privacy Policy.
-Manage Cookie Preferences
-Accept All
-Reject All

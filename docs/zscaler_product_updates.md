@@ -1,7 +1,6 @@
 # 製品アップデート
 
-最終更新日時: 2026-12-13T23:15:39 UTC
-
+最終更新日時: 2026-12-14T23:14:40 UTC
 ソースURL: https://www.zscaler.com/products
 
 ---
@@ -30,6 +29,10 @@ Network & Security Transformation
 
 Show 18 more
 Jump to Industry Solutions
+Zscaler Identity Protection for Zero Trust Security
+
+Protect your organization from identity based attacks with Zscaler Identity Protection. Gain continuous visibility, risk monitoring and real threat detection.
+
 Divestitures | Solutions | Zscaler
 
 When you’re ready to secure your deal value, Zscaler M&A and divestiture experts can help.
@@ -46,17 +49,9 @@ Zscaler AppProtection
 
 Zscaler AppProtection protects private apps from web- and identity-based attacks, and streamlines private access management as a key part ZPA
 
-Zscaler Identity Protection for Zero Trust Security
-
-Protect your organization from identity based attacks with Zscaler Identity Protection. Gain continuous visibility, risk monitoring and real threat detection.
-
 Endpoint Data Loss Prevention (DLP) Solutions | Zscaler
 
 Protect sensitive data with Zscaler Endpoint DLP. Prevent data leaks, ensure compliance, and secure endpoints with real-time monitoring and controls.
-
-Secure Remote Access | Zscaler
-
-Secure remote access to business applications with zero trust to enable a hybrid workforce so users can safely work from anywhere.
 
 Zscaler Business Analytics | Zscaler
 
@@ -66,6 +61,10 @@ AI Guard for Users: Granular AI Access Control | Zscaler
 
 Enable safe generative AI adoption. Zscaler AI Guard for Users delivers granular, risk-based access control across 3,500+ AI tools without blocking productivity.
 
+AI Endpoint Security: Endpoint to Cloud Policy | Zscaler
+
+Govern local AI models, browser extensions, and coding assistants. Get unified endpoint-to-cloud AI security and catch malicious components on the device.
+
 1
 2
 3
@@ -74,13 +73,13 @@ Enable safe generative AI adoption. Zscaler AI Guard for Users delivers granular
 ...
 10
 Browse industry solutions for your market
-Secure Retail Operations with Zero Trust AI Security | Zscaler
-
-Protect retail operations from storefront to supply chain. Secure omnichannel experiences, prevent ransomware, and reduce breach risks with Zero Trust AI security.
-
 Government Cybersecurity | Federal Cybersecurity | Zscaler
 
 Zscaler enables the government and federal cybersecurity by securely connecting users to applications regardless of device, location, or network.
+
+Secure Retail Operations with Zero Trust AI Security | Zscaler
+
+Protect retail operations from storefront to supply chain. Secure omnichannel experiences, prevent ransomware, and reduce breach risks with Zero Trust AI security.
 
 Strengthen Manufacturing and Industrial OT Security
 
