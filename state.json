@@ -1,31 +1,31 @@
 {
   "zia_release_notes": {
-    "hash": "40de79b8b9b611dccca85009f7ae63f92fc7c7705c03634e9403cd50abc85cbc",
-    "last_checked": "2026-12-14T23:14:40.021282+00:00",
-    "last_updated": "2026-12-13T23:15:39.679614+00:00",
+    "hash": "6065012c5ba12cf2fd93e24ae7c83afd7a6d978634f2d7bd12ff095a8f7a729d",
+    "last_checked": "2026-12-15T23:18:02.405676+00:00",
+    "last_updated": "2026-12-15T23:18:02.405676+00:00",
     "initialized": true
   },
   "zpa_release_notes": {
-    "hash": "17889fade1f6dd34f8cd09be3dedbba968a59e6181d81f1078aa4327ba828aff",
-    "last_checked": "2026-12-14T23:14:40.021282+00:00",
-    "last_updated": "2026-12-13T23:15:39.679614+00:00",
+    "hash": "7e21e301ac80932bc5851a97b4374d15c8d44b568c6efab07ddfe6b4d956956d",
+    "last_checked": "2026-12-15T23:18:02.405676+00:00",
+    "last_updated": "2026-12-15T23:18:02.405676+00:00",
     "initialized": true
   },
   "zdx_release_notes": {
-    "hash": "f9dce5a93c2702f3b85dd38160221c33df7d9a519378fec5bb13dcf556d55ac8",
-    "last_checked": "2026-12-14T23:14:40.021282+00:00",
-    "last_updated": "2026-12-13T23:15:39.679614+00:00",
+    "hash": "3376d654797d2a4b80f9c5758579854d81872cd13a2a3f0837d521bfc05c1a49",
+    "last_checked": "2026-12-15T23:18:02.405676+00:00",
+    "last_updated": "2026-12-15T23:18:02.405676+00:00",
     "initialized": true
   },
   "security_advisories": {
-    "hash": "56b6ca453035e9c701cfa9c6be42e3cc0d99f26b909fb7a7034a2b0f466c9e16",
-    "last_checked": "2026-12-14T23:14:40.021282+00:00",
-    "last_updated": "2026-12-14T23:14:40.021282+00:00",
+    "hash": "138cefb8e7077c1e99ca7bb938ec366d095c4ac947eb9ebd91fe6d86aae33a29",
+    "last_checked": "2026-12-15T23:18:02.405676+00:00",
+    "last_updated": "2026-12-15T23:18:02.405676+00:00",
     "initialized": true
   },
   "product_updates": {
     "hash": "396dde8842152f9c0932799f1207edfd3a608f123680ce4a20cbfc539dbcea19",
-    "last_checked": "2026-12-14T23:14:40.021282+00:00",
+    "last_checked": "2026-12-15T23:18:02.405676+00:00",
     "last_updated": "2026-12-14T23:14:40.021282+00:00",
     "initialized": true
   }
