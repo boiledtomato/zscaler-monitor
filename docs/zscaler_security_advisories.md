@@ -1,6 +1,6 @@
 # セキュリティアドバイザリ
 
-最終更新日時: 2026-12-14T23:14:40 UTC
+最終更新日時: 2026-12-15T23:17:02 UTC
 ソースURL: https://trust.zscaler.com/
 
 ---
@@ -11,23 +11,23 @@ All zscaler services are currently online.
 
 Transactions Processed
 0
-1.2 M
-2.4 M
-3.7 M
-4.9 M
-6.1 M
-7.3 M
-8.6 M
-9.8 M
-11 M
-7,012,945
+1.1 M
+2.2 M
+3.3 M
+4.4 M
+5.6 M
+6.7 M
+7.8 M
+8.9 M
+10 M
+6,885,320
 per second
 
-5.9 M
+11.1 M
 
 Daily Peak
 
-229.4 B
+624.1 B
 
 Last Day
 
@@ -46,14 +46,14 @@ Policies Enforced
 420 K
 560 K
 700 K
-338,967
+331,200
 per second
 
-391.1 K
+556.6 K
 
 Daily Peak
 
-17.5 B
+33.6 B
 
 Last Day
 
@@ -67,20 +67,20 @@ Last Year
 
 Threats Blocked
 0
-1.5 K
-3 K
-4.5 K
+2 K
+4 K
 6 K
 8 K
-9 K
-6,989
+10 K
+12 K
+8,964
 per second
 
-5.9 K
+8.3 K
 
 Daily Peak
 
-316.2 M
+456.9 M
 
 Last Day
 

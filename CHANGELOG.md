@@ -1,3 +1,41 @@
+# Zscaler 変更履歴
+
+## 2026-12-15T23:17:10 UTC - ZIA リリースノート
+
+ソース: https://help.zscaler.com/zia/release-upgrade-summary-2026
+
+**変更内容の要約:**
+Internet & SaaS (ZIA) Help  Release Notes  Internet & SaaS Service Release Notes  Release Upgrade Summary (2026) Internet & SaaS (ZIA) Release Upgrade Summary (2026) Ask Zscaler  This article provides a summary of all new features and enhancements per Zscaler cloud for Zscaler Internet Access (ZIA). Zscaler will email a notification to your organization's registered support contacts approximately one week before your cloud is upgraded. To see scheduled maintenance updates for your cloud, visit t...
+
+---
+
+## 2026-12-15T23:17:10 UTC - ZPA リリースノート
+
+ソース: https://help.zscaler.com/zpa/release-upgrade-summary-2026
+
+**変更内容の要約:**
+Private Access (ZPA) Help  Release Notes  ZPA Service Release Notes  Release Upgrade Summary (2026) Private Access (ZPA) Release Upgrade Summary (2026) Ask Zscaler  This article provides a summary of all new features and enhancements per Zscaler cloud for the Zscaler Admin Console. To see scheduled maintenance updates for your cloud, visit the Trust Portal.  When Zscaler cloud and the Zscaler Admin Console updates are deploying, some functionality will not be available until the deployment proce...
+
+---
+
+## 2026-12-15T23:17:10 UTC - ZDX リリースノート
+
+ソース: https://help.zscaler.com/zdx/release-upgrade-summary-2026
+
+**変更内容の要約:**
+Digital Experience (ZDX) Help  Release Notes  Release Upgrade Summary (2026) Digital Experience (ZDX) Release Upgrade Summary (2026) Ask Zscaler  This article provides a summary of all new features and enhancements per Zscaler cloud for Digital Experience (ZDX). Zscaler will email a notification to your organization's registered support contacts approximately one week before your cloud is upgraded. To see scheduled maintenance updates for your cloud, visit the Trust Portal.  Select your Zscaler...
+
+---
+
+## 2026-12-15T23:17:10 UTC - セキュリティアドバイザリ
+
+ソース: https://trust.zscaler.com/
+
+**変更内容の要約:**
+All Zscaler Services are functional  All zscaler services are currently online.  Transactions Processed 0 1.1 M 2.2 M 3.3 M 4.4 M 5.6 M 6.7 M 7.8 M 8.9 M 10 M 6,885,320 per second  11.1 M  Daily Peak  624.1 B  Last Day  14.7 T  Last Month  84.4 T  Last Year  Policies Enforced 0 140 K 280 K 420 K 560 K 700 K 331,200 per second  556.6 K  Daily Peak  33.6 B  Last Day  851.7 B  Last Month  4.4 T  Last Year  Threats Blocked 0 2 K 4 K 6 K 8 K 10 K 12 K 8,964 per second  8.3 K  Daily Peak  456.9 M  Las...
+
+---
+
 ## 2026-12-14T23:14:40 UTC - セキュリティアドバイザリ
 
 ソース: https://trust.zscaler.com/
