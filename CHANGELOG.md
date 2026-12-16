@@ -1,6 +1,113 @@
 # Zscaler 変更履歴
 
 ## 2026-12-15T23:17:10 UTC - ZIA リリースノート
+## 2026-12-16 23:05 UTC — 製品アップデート
+
+ソース: [https://www.zscaler.com/products](https://www.zscaler.com/products)
+**追加内容（抜粋）:**
+> Products &amp; Solutions | Zscaler This site uses JavaScript to provide a number of functions, to use this site please enable JavaScript in your browser. Request a demo Contact Us Show Sign In Zscaler Cloud Portal Zscaler Cloud Portal One Zscaler Cloud Portal Two Zscaler Cloud Portal Three Zscaler Cloud Portal Beta admin.zscloud.net Zscaler Private Access Cloud Portal One Zscaler Private Access Cloud Portal Two Show English Français Deutsch Italiano 日本語 Castellano - Mexico Castellano - España Portugues - Brasil 한국어 繁體中文 Home Platform Solutions Resources Company Zscaler&#x27;s Unified Platform The Zscaler unified cybersecurity platform, built on the Zero Trust Exchange. One platform makes your attack surface disappear and scales with AI. Learn More Zero Trust SASE Everywhere Security for AI Data Security Agentic SecOps Zero Trust SASE Everywhere Secure users, devices, workloads, and agents with the only SASE built for zero trust and AI. Learn More Secure Internet Access (ZIA) Protect users when they browse the internet or use SaaS apps. Secure Private Access (ZPA) Connect users to private apps without a VPN. Zero Trust Branch Connect users and devices across branches, campuses, and factories. Zero Trust Cloud Transform your workload security from firewalls to zero trust. Digital Experience (ZDX) Rapidly detect and resolve app, network, and device issues. Zero Trust Browser Secure browsing and private app access on any device. Cloud Sandbox Defend against unknown file-based threats. Endpoint Context (New) Extend and fine-tune inline policy with process-level context Zero Trust Firewall Extend traffic inspection to all ports and protocols. Zero Trust Gateway Manage security for all workloads. Business Continuity Maintain security and uptime during critical failures. Privileged Remote Access Enable secure, controlled, clientless remote access. Zscaler Cellular Secure cellular devices and telecom infrastructure. Zero Trust SASE Everywhere Security for AI Data Security Agentic SecOps Solutions From use cases and industries to technology partners, find the right combination of solutions for your organization. Learn More Use Cases Industries Partner Technology Partnerships AI Asset Management AI Security Attack Surface Management BYOD Security Continuous Threat Exposure Management Data Security Developer Workflows Microsegmentation OT Segmentation Quantum-Safe Cryptography Replace VPN Secure Access to AI Secure B2B Secure East-West Traffic Secure Ingress and Egress Traffic Secure IoT/OT Secure the Workforce Security Context Graph Zero Trust + AI Zero Trust SD-WAN Use Cases Industries Partner Technology Partnerships Resource Library Stay up to date with the latest cybersecurity insights, reports, guides, webinars, and customer stories. Learn More Community and Support Resources and Insights Tools We are here to help. Connect with experts, find answers, and get the help you need from documentation and peer forums to live technical support. Get Help Contact Support Reach Zscaler&#x27;s technical support team 24/7 by ticket or phone. Customer Success Center Training, best practices, and resources to get the most from your Zscaler deployment. Release Notes The latest product updates, new features, and bug fixes across all Zscaler services. Trust Portal Real-time service health, uptime status, and planned maintenance notifications. Zenith Community Connect with 374,000+ Zscaler users, partners, and experts. Zscaler Help Portal Technical documentation, product guides, and troubleshooting tips. Community and Support Resources and Insights Tools About Zscaler Using the world’s largest security cloud, Zscaler helps leading companies stay ahead of threats and simplify business. Learn More Company Information News and Announcements Who We Are The people, values, and vision behind Zscaler and everything you need to know about us as a company. Analyst Recognition See why Gartner, Forrester, and others rank Zscaler a leader. Careers Join a team on a mission to make the world a safer place to do business. Compliance Certifications, authorizations, and audit reports for the Zscaler platform. Corporate Responsibility How Zscaler drives positive impact through stewardship. Culture Learn how we work, what we value, and what drives us. Frequently Asked Questions Quick answers about who we are, what we do, and how the platform works. Investor Relations Financial results, SEC filings, and corporate governance for NASDAQ: ZS. Leadership Team Meet the executives and board members driving Zscaler&#x27;s vision and strategy. Zenith Ventures Investing in the next generation of zero trust and AI startups. Company Information News and Announcements Home Platform Solutions Resources Company Request a demo Contact Us Sign In Language Browse industry solutions for your market Solutions Connect and secure your entire enterprise. 01 Zscaler for Users Detect and prevent sophisticated cyberthreats with the context you need for fast, accurate incident response. Dive deeper 02 Zscaler for Workloads Minimize your organization’s attack surface, automate your security, and dramatically reduce business risk. Dive deeper 03 Zscaler for IoT and OT Deploy AI-powered protection and secure, direct, private application access for anyone, anywhere, on any device. Dive deeper Zscaler&#x27;s Unified Cybersecurity Platform Learn more Platform Zscaler Platform AI Security Data Security SecOps Product &amp; Solutions Product Tours Industries Partners Carbon Company About Zscaler Zscaler FAQ Leadership Careers Investors Press Responsibility Contact Pricing Popular Links Community Analysts News Zenith Live Events Executive Insights App RESOURCES ThreatLabz Research Resource Library Blog Webinars Zpedia Articles Cyber Academy Customer Stories Customer Success Center Support Contact Support Help Portal Security Advisories Disclose a Vulnerability Security Risk Assessments Compliance Partner Portal Home Zscaler is universally recognized as the leader in zero trust. Leveraging the largest security cloud on the planet, Zscaler anticipates, secures, and simplifies the experience of doing business for the world&#x27;s most established companies. Visit us on Facebook (opens in a new tab) Find us on LinkedIn (opens in a new tab) Follow us on X (opens in a new tab) Subscribe our Youtube Channel (opens in a new tab) Follow us on Instagram (opens in a new tab) Sitemap Privacy Legal Security Cookie preferences © 2026 Zscaler, Inc. All rights reserved. Zscaler™ and other trademarks listed at zscaler.com/legal/trademarks are either (i) registered trademarks or service marks or (ii) trademarks or service marks of Zscaler, Inc. in the United States and/or other countries. Any other trademarks are the properties of their respective owners.
+**削除内容（抜粋）:**
+> ~~最終更新日時: 2026-12-14T23:14:40 UTC~~
+> ~~ソースURL: https://www.zscaler.com/products~~
+> ~~---~~
+
+---
+## 2026-12-16 23:05 UTC — セキュリティアドバイザリ
+
+ソース: [https://trust.zscaler.com/](https://trust.zscaler.com/)
+**更新セクション:**
+- # Zscaler Trust - インシデント/アドバイザリ RSS
+- ## ZTB-IN-M1 Cloud Maintenance - ztb-in-m1
+- ## Dubai I Datacenter Issue - zscalerthree.net
+- ## Upcoming Service Location Expansions - zscaler.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zpatwo.net
+- ## Additions to Zscaler Hub IP Address Ranges - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net
+- ## Update to Filter Behavior in Zscaler Agentic SecOps - app.avalor.io, app.eu.avalor.io, app.aps.avalor.io
+- ## Reporting and Logging Issue - zscalertwo.net
+- ## Scheduled Maintenance : ZIdentity Service Upgrade - zslogin.net
+- ## CASB scanning failures with Service Now - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net
+- ## External Infrastructure Issue (Microsoft Azure) - zscaler.net, zscalerone.net, zscalertwo.net, zscloud.net, zscalerthree.net, private.zscaler.com, zdxcloud.net, zpatwo.net
+**追加内容（抜粋）:**
+> - 公開: Wed, 16 Dec 2026 22:20:30 GMT
+> - ステータス: Upcoming  カテゴリ: Scheduled maintenance
+> - URL: https://trust.zscaler.com/ztb-in-m1/posts/33210
+> - 影響:
+> Zscaler will be performing cloud maintenance activity for ZTB-IN-M1 to deliver continued improvements in performance, stability, and security. Maintenance window: Wed, 16 Dec 2026 15:00:00 UTC &nbsp; Duration: 1 hours No service downtime is anticipated during this maintenance window, and services are expected to remain available. However, as with any maintenance activity, there remains a limited risk of intermittent impact or brief disruption. We appreciate your understanding and cooperation.
+> ...他 25 件
+**削除内容（抜粋）:**
+> ~~最終更新日時: 2026-12-15T23:17:02 UTC~~
+> ~~ソースURL: https://trust.zscaler.com/~~
+> ~~---~~
+
+---
+## 2026-12-16 23:04 UTC — ZDX リリースノート
+
+ソース: [https://help.zscaler.com/zdx/release-notes](https://help.zscaler.com/zdx/release-notes)
+**更新セクション:**
+- # ZDX リリースノート ページ一覧 (sitemap)
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2026
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2025
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2024
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2023
+- ## https://help.zscaler.com/zdx/release-upgrade-summary-2022
+**追加内容（抜粋）:**
+> - 2026-12-15T12:37Z | https://help.zscaler.com/zdx/release-upgrade-summary-2026
+> - 2026-12-03T08:55Z | https://help.zscaler.com/zdx/release-upgrade-summary-2025
+> - 2026-12-02T06:09Z | https://help.zscaler.com/zdx/release-upgrade-summary-2024
+> - 2026-12-02T06:08Z | https://help.zscaler.com/zdx/release-upgrade-summary-2023
+> - 2022-03-14T09:52Z | https://help.zscaler.com/zdx/release-upgrade-summary-2022
+> ...他 7 件
+**削除内容（抜粋）:**
+> ~~最終更新日時: 2026-12-15T23:17:02 UTC~~
+> ~~ソースURL: https://help.zscaler.com/zdx/release-upgrade-summary-2026~~
+> ~~---~~
+
+---
+## 2026-12-16 23:04 UTC — ZPA リリースノート
+
+ソース: [https://help.zscaler.com/zpa/release-notes](https://help.zscaler.com/zpa/release-notes)
+**更新セクション:**
+- # ZPA リリースノート ページ一覧 (sitemap)
+- ## https://help.zscaler.com/zpa/release-upgrade-summary-2026
+- ## https://help.zscaler.com/zpa/network-connector-release-summary-2026
+- ## https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+- ## https://help.zscaler.com/zpa/app-connector-release-summary-2026
+- ## https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
+**追加内容（抜粋）:**
+> - 2026-12-15T08:22Z | https://help.zscaler.com/zpa/release-upgrade-summary-2026
+> - 2026-12-10T12:10Z | https://help.zscaler.com/zpa/network-connector-release-summary-2026
+> - 2026-12-09T16:11Z | https://help.zscaler.com/zpa/private-cloud-controller-release-summary-2026
+> - 2026-12-09T16:04Z | https://help.zscaler.com/zpa/app-connector-release-summary-2026
+> - 2026-12-09T15:56Z | https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026
+> ...他 25 件
+**削除内容（抜粋）:**
+> ~~最終更新日時: 2026-12-15T23:17:02 UTC~~
+> ~~ソースURL: https://help.zscaler.com/zpa/release-upgrade-summary-2026~~
+> ~~---~~
+
+---
+## 2026-12-16 23:04 UTC — ZIA リリースノート
+
+ソース: [https://help.zscaler.com/zia/release-notes](https://help.zscaler.com/zia/release-notes)
+**更新セクション:**
+- # ZIA リリースノート ページ一覧 (sitemap)
+- ## https://help.zscaler.com/zia/zscaler-endpoint-dlp-release-summary-2026
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2026
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2023
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2025
+- ## https://help.zscaler.com/zia/release-upgrade-summary-2024
+**追加内容（抜粋）:**
+> - 2026-12-14T11:19Z | https://help.zscaler.com/zia/zscaler-endpoint-dlp-release-summary-2026
+> - 2026-12-14T06:15Z | https://help.zscaler.com/zia/release-upgrade-summary-2026
+> - 2026-12-07T04:26Z | https://help.zscaler.com/zia/release-upgrade-summary-2023
+> - 2026-12-02T06:28Z | https://help.zscaler.com/zia/release-upgrade-summary-2025
+> - 2026-12-02T06:26Z | https://help.zscaler.com/zia/release-upgrade-summary-2024
+> ...他 9 件
+**削除内容（抜粋）:**
+> ~~最終更新日時: 2026-12-15T23:17:02 UTC~~
+> ~~ソースURL: https://help.zscaler.com/zia/release-upgrade-summary-2026~~
+> ~~---~~
+
+---
 
 ソース: https://help.zscaler.com/zia/release-upgrade-summary-2026
 
