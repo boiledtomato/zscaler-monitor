@@ -1,0 +1,182 @@
+{
+ "friday": "2026-12-18",
+ "since": "2026-12-11",
+ "until": "2026-12-17",
+ "products": {
+  "zcc": {
+   "name": "Zscaler Client Connector（ZCC）",
+   "entries": [
+    {
+     "date": "2026-12-11",
+     "category": "Release Available",
+     "title": "Zscaler Client Connector Service 4.6.1",
+     "text": "Adds a limit to Trusted Network creation to allow a maximum of 1,000 Trusted Networks. To learn more, see Configuring Trusted Networks for Zscaler Client Connector.\nUpdates the Registered Devices tab in the App Store to display a Migrated Registered Devices column with the number of end user devices that have been migrated to Authentication Service. To learn more, see About the Zscaler Client Connector App Store and Migrating End Users to Authentication Service.\nFixes an issue where OneAPI requests from Zscaler Client Connector could return a 401 Invalid Token timeout error for tenants with Authentication Service enabled using Private Access but not Internet & SaaS.\nFixes an issue where Zscaler Client Connector didn’t revert to the previous version after administrators force removed a Windows device for a tenant with Authentication Service for End Users enabled.\nUpdates Internet & SaaS Posture Profiles to return an error and not allow saving after selecting the Server Validated Client Certificate option from the Select Device Posture drop-down list when adding a posture profile since this device posture is not supported with Internet & SaaS Posture Profiles.\nPhased rollout isn’t supported for tenants with Authentication Service enabled and devices for tenants with Authentication Service enabled are automatically upgraded using a mass rollout. The option to select either a Phased Rollout or a Mass Rollout from the Add App Store Group Policy window in the App Store has been removed for tenants with Authentication Service for Users enabled. To learn more, see Configuring an App Update in the Zscaler Client Connector App Store.\nReplaces the Apply From Timestamp (in UTC) option with separate options for Apply From Time (in UTC) and Apply From Date (in UTC) in the Add App Store Group Policy window.\nFixes an issue where the rule order of app profiles could be changed unexpectedly if multiple admins were making changes to the app profiles by no longer allowing you to save an app profile without refreshing and incorporating the latest updates.",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/configuring-trusted-networks-zscaler-client-connector",
+      "https://help.zscaler.com/zscaler-client-connector/about-zscaler-client-connector-app-store",
+      "https://help.zscaler.com/authentication-service/migrating-end-users-authentication-service",
+      "https://help.zscaler.com/zscaler-client-connector/force-removing-device-zscaler-admin-console",
+      "https://help.zscaler.com/zscaler-client-connector/adding-internet-saas-posture-profiles"
+     ],
+     "anchor": "id-1547140",
+     "page": "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026",
+     "cloud": "mobile.zscaler.net",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-14",
+     "category": "Release Available: Client Connector 5.0.2.112 for Android",
+     "title": "Zscaler Client Connector 5.0.2.112 Enhancements and Fixes",
+     "text": "Fixes an issue that caused Zscaler Client Connector to display the error message Authentication issues blocking security services in Internet & SaaS after users updated to version 5.0.1.275 and signed in again.\nFixes an issue that caused email apps on Samsung devices to stop syncing after upgrading to Zscaler Client Connector version 5.0 and later.",
+     "links": [],
+     "anchor": "id-1548114",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Android",
+     "platforms": [
+      "Android",
+      "ChromeOS"
+     ]
+    },
+    {
+     "date": "2026-12-15",
+     "category": "Release Available: Client Connector 4.2.2.168 for Linux",
+     "title": "Zscaler Client Connector 4.2.2.168 Enhancements and Fixes",
+     "text": "Updates Zscaler Client Connector to exclude compromised TLS intermediate certificates associated with digital certificate provider eMudhra when loading root certificates. To learn more, see the trust post.\nFixes an issue that left Private Access stuck in a Connecting state after Linux devices woke from sleep and caused DNS requests to be intercepted and remain unresolved.\nFixes an issue where during login, the required Firefox policy files were overwritten by Zscaler Client Connector even when Enforce Firefox Integration was disabled in Endpoint Configuration.\nFixes an issue that caused log exports to fail with the error Failed to Export Logs because AppArmor reused a stale policy instead of compiling the updated profile.\nFixes an issue that prevented the Zscaler Client Connector tray from opening when Notepad++ was installed.\nFixes an issue that prevented users from accessing URLs when Zscaler Client Connector intercepted DNS traffic and fell back to TLS as configured in the Forwarding Profile using the Allow TLS Fallback setting for Zscaler Tunnel (Z-Tunnel) 2.0.\nFixes an issue that left Zscaler Client Connector stuck in a connecting state and caused a zstunnel core dump that consumed available disk space.\nFixes an issue that caused Zscaler Client Connector to crash on Ubuntu when processing fragmented IPv6 UDP traffic.",
+     "links": [],
+     "anchor": "id-1548110",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Linux",
+     "platforms": [
+      "Linux"
+     ]
+    },
+    {
+     "date": "2026-12-17",
+     "category": "Release Available: Client Connector 5.0.5 for iOS",
+     "title": "Zscaler Client Connector 5.0.5 Enhancements and Fixes",
+     "text": "Fixes an issue that caused Microsoft Teams calls to drop when Private Access reconnected after sleep or wake because Zscaler Client Connector applied the tunnel network settings twice, briefly disrupting the tunnel.",
+     "links": [],
+     "anchor": "id-1548072",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "iOS",
+     "platforms": [
+      "iOS"
+     ]
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026"
+   ]
+  },
+  "zia": {
+   "name": "Zscaler Internet Access（ZIA）",
+   "entries": [
+    {
+     "date": "2026-12-14",
+     "category": "Feature Available",
+     "title": "Virtual Service Edge Support for KVM",
+     "text": "Zscaler Virtual Service Edge support is extended to KVM-based hypervisors. You can deploy Virtual Service Edges on KVM, including Red Hat OpenShift and Proxmox VE in both cluster and standalone modes. As part of this update, you can download the KVM VM image from the Virtual Service Edges page.\nTo learn more, see Configuring Virtual Service Edge for Internet & SaaS: KVM.",
+     "links": [
+      "https://help.zscaler.com/zia/configuring-virtual-service-edge-internet-saas-kvm"
+     ],
+     "anchor": "id-1547347",
+     "page": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+     "cloud": "zscaler.net",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-16",
+     "category": "Feature Available",
+     "title": "Bulk Update of Locations Using API",
+     "text": "Internet & SaaS (ZIA) API includes a new PATCH /locations/bulkUpdate endpoint that allows you to perform partial updates on up to 1,000 locations in a single request. It updates only the fields specified in the request for the specified location IDs, and all other fields remain unchanged.\nThis endpoint is accessible only via OneAPI.\nTo learn more, refer to the ZIA API Reference Guide on Automation Hub.",
+     "links": [],
+     "anchor": "id-1548094",
+     "page": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+     "cloud": "zscaler.net",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-16",
+     "category": "Feature Available",
+     "title": "Support for Browser Extensions in Isolation for Internet & SaaS",
+     "text": "Zero Trust Browser supports the use of browser extensions, such as Okta Browser Plugin, 1Password, and Grammarly, during an isolation session. Administrators can enable browser extensions for users when configuring isolation profiles for Internet & SaaS (ZIA) in the Zscaler Admin Console. Admins can configure up to 5 browser extensions for a single isolation profile.\nWhen browser extensions are enabled, users can access them in the Zero Trust Mode menu while in an isolation session.\nTo learn more, see Using Browser Extensions in Isolation, Creating Isolation Profiles for Internet & SaaS, and Using the Zero Trust Mode Menu in Native Browser Experience.",
+     "links": [
+      "https://help.zscaler.com/zero-trust-browser/using-browser-extensions-isolation",
+      "https://help.zscaler.com/zero-trust-browser/creating-isolation-profiles-for-internet-and-saas",
+      "https://help.zscaler.com/zero-trust-browser/using-zero-trust-mode-menu-native-browser-experience"
+     ],
+     "anchor": "id-1542900",
+     "page": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+     "cloud": "zscaler.net",
+     "platforms": []
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zia/release-upgrade-summary-2026"
+   ]
+  },
+  "zpa": {
+   "name": "Zscaler Private Access（ZPA）",
+   "entries": [
+    {
+     "date": "2026-12-11",
+     "category": "Feature in Limited Availability",
+     "title": "Support for User Behavior Anomaly Detections in Log Types",
+     "text": "You can forward User Behavior Anomaly detections and associated metadata to your SIEM via the Log Streaming Service (LSS). You can customize the log stream with an option to include high-level alerts, detailed metadata, or both. This enhancement provides you with the essential context needed to validate and respond to potential threats identified by user behavior analytics.\nTo learn more, see Configuring Log Receivers.",
+     "links": [
+      "https://help.zscaler.com/zpa/configuring-log-receiver"
+     ],
+     "anchor": "id-1542209",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-16",
+     "category": "Feature in Limited Availability",
+     "title": "Sticky Cache Settings",
+     "text": "You can configure how Private Access (ZPA) maintains sticky cache for application segments when directing traffic to App Connectors. Sticky cache settings let you control the primary identifier used for stickiness and how application destinations are grouped. These settings provide greater control over traffic distribution and help maintain consistent App Connector selection for application traffic.\nTo learn more, see Configuring Defined Application Segments.",
+     "links": [
+      "https://help.zscaler.com/zpa/configuring-defined-application-segments"
+     ],
+     "anchor": "id-1542180",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    },
+    {
+     "date": "2026-12-17",
+     "category": "Feature Available",
+     "title": "Smart Card Authentication in Isolation",
+     "text": "Zero Trust Browser provides the Authentication Bridge capability so that users can authenticate via smart card (YubiKey) to securely access web applications from managed or unmanaged devices during an isolation session.\nUsing the Authentication Bridge requires deploying the Zero Trust Browser Extension. Additionally, admins must enable and configure a setting for users in their Private Access isolation profiles in the Zscaler Admin Console.\nTo learn more, see Understanding Authentication Bridge for Smart Card Authentication in Isolation and Creating Isolation Profiles for Private Access.",
+     "links": [
+      "https://help.zscaler.com/zero-trust-browser/understanding-smart-card-authentication-isolation",
+      "https://help.zscaler.com/zero-trust-browser/creating-isolation-profiles-for-private-access"
+     ],
+     "anchor": "id-1546627",
+     "page": "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+     "cloud": "private.zscaler.com",
+     "platforms": []
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zpa/app-connector-release-summary-2026",
+    "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026"
+   ]
+  },
+  "zdx": {
+   "name": "Zscaler Digital Experience（ZDX）",
+   "entries": [],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zdx/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026"
+   ]
+  }
+ }
+}
