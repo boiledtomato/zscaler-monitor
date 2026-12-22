@@ -1,5 +1,12 @@
 # Zscaler 変更履歴
 
+## 2026-12-22 23:02 UTC — 製品アップデート
+
+ソース: [https://www.zscaler.com/products](https://www.zscaler.com/products)
+**変更内容の要約:** 取得方法がWebFetch(要約抽出)に変わり、従来保存されていた生ページ全文(ナビゲーション/フッター含む)から製品一覧の本文のみに置換された。製品一覧: ZIA, ZPA, Zero Trust Branch/Cloud/Browser/Firewall/Gateway, ZDX, Cloud Sandbox, Endpoint Context (New), Business Continuity, Privileged Remote Access, Zscaler Cellular。実質的な製品変更かは未確認(取得方法の差異による可能性あり)。
+
+---
+
 ## 2026-12-15T23:17:10 UTC - ZIA リリースノート
 ## 2026-12-16 23:05 UTC — 製品アップデート
 
