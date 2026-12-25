@@ -1,0 +1,203 @@
+{
+ "friday": "2026-12-25",
+ "since": "2026-12-18",
+ "until": "2026-12-24",
+ "products": {
+  "zcc": {
+   "name": "Zscaler Client Connector（ZCC）",
+   "entries": [
+    {
+     "date": "2026-12-18",
+     "category": "Release Available: Client Connector 5.0.0.1405 for Windows",
+     "title": "Zscaler Client Connector 5.0.0.1405 Enhancements and Fixes",
+     "text": "Supports automatic installation of the endpoint software used with Endpoint AI Security through Zscaler Client Connector for Authentication Service users. To learn more, contact your Zscaler Account team.\nFixes an issue where Zscaler Client Connector sent repeated device update API requests to the Authentication Service for multiple VDI clones signed in with the same user account.\nFixes an issue where Internet & SaaS could reconnect after it was disabled from the ZSACLI.\nFixes an issue where, after users reauthenticated to Private Access while in Business Continuity mode, Zscaler Client Connector connected to the default cloud and users lost Internet & SaaS access.\nFixes an issue where users could not access the machine tunnel using Zscaler Diagnostics from the Other User sign-in option on Active Directory-joined Windows devices.\nFixes an issue where Windows devices could enter recovery mode during a Zscaler Client Connector upgrade if a driver file from an earlier installation was still in use.\nFixes an issue where the Firewall device posture check failed even though the firewall was enabled when the device used Microsoft Intune to manage its firewall policies.\nFixes an issue where Zscaler Client Connector sent unnecessary IPv6 (AAAA) DNS queries on IPv4-only networks. This fix reduces DNS traffic and prevents DNS failures when connected to a VPN.\nFixes an issue where Zscaler Endpoint Firewall created permit filters to the loopback addresses by default, which could allow Windows AppContainers to access any other process listening on the loopback addresses including local system services.\nFixes an issue where Zscaler Client Connector entered a Network Error state when users turned off Wi-Fi while using built-in cellular data on a device with dual stack Wi-Fi (IPv4 and IPv6) and IPv4-only cellular.\nFixes an issue where the Private Access reauthentication notification repeated on trusted networks where Private Access was disabled.\nFixes an issue where system-wide proxy changes applied by GPO policies were not detected by Zscaler Client Connector, potentially causing tunnel bypass or unexpected re-authentication prompts.\nFixes an issue where users couldn't access Azure Private Link applications through Private Access when DNS returned a mixed-case CNAME response.\nFixes an issue where Private Access registration failed after an end user migration to Authentication Service because the access token and ID token identified different users.\nFixes an issue where fi",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/interacting-zscaler-client-connector-remotely",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-device-posture-profiles#Firewall",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-zscaler-client-connector-app-profiles#firewall",
+      "https://help.zscaler.com/zpa/configuring-private-link-domains"
+     ],
+     "anchor": "id-1548198",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "category": "Release Available: Client Connector 4.9.0.586 for Windows",
+     "title": "Zscaler Client Connector 4.9.0.586 Enhancements and Fixes",
+     "text": "Fixes an issue where Zscaler Client Connector sent repeated device update API requests to the Authentication Service for multiple VDI clones signed in with the same user account.\nFixes an issue where, after users reauthenticated to Private Access while in Business Continuity mode, Zscaler Client Connector connected to the default cloud and users lost Internet & SaaS access.\nFixes an issue where users could not access the machine tunnel using Zscaler Diagnostics from the Other User sign-in option on Active Directory-joined Windows devices.\nFixes an issue where Windows devices could enter recovery mode during a Zscaler Client Connector upgrade if a driver file from an earlier installation was still in use.\nFixes an issue where the Firewall device posture check failed even though the firewall was enabled when the device used Microsoft Intune to manage its firewall policies.\nFixes an issue where Zscaler Client Connector sent unnecessary IPv6 (AAAA) DNS queries on IPv4-only networks. This fix reduces DNS traffic and prevents DNS failures when connected to a VPN.\nFixes an issue where Zscaler Endpoint Firewall created permit filters to the loopback addresses by default, which could allow Windows AppContainers to access any other process listening on the loopback addresses including local system services.\nFixes an issue where system-wide proxy changes applied by GPO policies were not detected by Zscaler Client Connector, potentially causing tunnel bypass or unexpected re-authentication prompts.\nFixes an issue where users couldn't access Azure Private Link applications through Private Access when DNS returned a mixed-case CNAME response.\nFixes an issue where file uploads to Private Access applications might fail mid-transfer on slower networks.",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/configuring-device-posture-profiles#Firewall",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-zscaler-client-connector-app-profiles#firewall",
+      "https://help.zscaler.com/zpa/configuring-private-link-domains"
+     ],
+     "anchor": "id-1548237",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "category": "Release Available: Client Connector 4.8.0.367 for Windows",
+     "title": "Zscaler Client Connector 4.8.0.367 Enhancements and Fixes",
+     "text": "Fixes an issue where Zscaler Client Connector sent repeated device update API requests to the Authentication Service for multiple VDI clones signed in with the same user account.\nFixes an issue where, after users reauthenticated to Private Access while in Business Continuity mode, Zscaler Client Connector connected to the default cloud and users lost Internet & SaaS access.\nFixes an issue where users could not access the machine tunnel using Zscaler Diagnostics from the Other User sign-in option on Active Directory-joined Windows devices.\nFixes an issue where Windows devices could enter recovery mode during a Zscaler Client Connector upgrade if a driver file from an earlier installation was still in use.\nFixes an issue where Zscaler Client Connector sent unnecessary IPv6 (AAAA) DNS queries on IPv4-only networks. This fix reduces DNS traffic and prevents DNS failures when connected to a VPN.\nFixes an issue where Zscaler Endpoint Firewall created permit filters to the loopback addresses by default, which could allow Windows AppContainers to access any other process listening on the loopback addresses including local system services.\nFixes an issue where file uploads to Private Access applications might fail mid-transfer on slower networks.",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/configuring-zscaler-client-connector-app-profiles#firewall"
+     ],
+     "anchor": "id-1548238",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "category": "Release Available: Client Connector 4.7.0.412 for Windows",
+     "title": "Zscaler Client Connector 4.7.0.412 Enhancements and Fixes",
+     "text": "Fixes an issue where Zscaler Client Connector sent repeated device update API requests to the Authentication Service for multiple VDI clones signed in with the same user account.",
+     "links": [],
+     "anchor": "id-1548239",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-12-18",
+     "category": "Release Available: Client Connector 4.10.0.566 for Windows",
+     "title": "Zscaler Client Connector 4.10.0.566 Enhancements and Fixes",
+     "text": "Supports automatic installation of the endpoint software used with Endpoint AI Security through Zscaler Client Connector for Authentication Service users. To learn more, contact your Zscaler Account team.\nFixes an issue where Zscaler Client Connector sent repeated device update API requests to the Authentication Service for multiple VDI clones signed in with the same user account.\nFixes an issue where, after users reauthenticated to Private Access while in Business Continuity mode, Zscaler Client Connector connected to the default cloud and users lost Internet & SaaS access.\nFixes an issue where users could not access the machine tunnel using Zscaler Diagnostics from the Other User sign-in option on Active Directory-joined Windows devices.\nFixes an issue where Windows devices could enter recovery mode during a Zscaler Client Connector upgrade if a driver file from an earlier installation was still in use.\nFixes an issue where the Firewall device posture check failed even though the firewall was enabled when the device used Microsoft Intune to manage its firewall policies.\nFixes an issue where Zscaler Client Connector sent unnecessary IPv6 (AAAA) DNS queries on IPv4-only networks. This fix reduces DNS traffic and prevents DNS failures when connected to a VPN.\nFixes an issue where Zscaler Endpoint Firewall created permit filters to the loopback addresses by default, which could allow Windows AppContainers to access any other process listening on the loopback addresses including local system services.\nFixes an issue where users couldn't access Azure Private Link applications through Private Access when DNS returned a mixed-case CNAME response.\nFixes an issue where file uploads to Private Access applications might fail mid-transfer on slower networks.",
+     "links": [
+      "https://help.zscaler.com/zscaler-client-connector/configuring-device-posture-profiles#Firewall",
+      "https://help.zscaler.com/zscaler-client-connector/configuring-zscaler-client-connector-app-profiles#firewall",
+      "https://help.zscaler.com/zpa/configuring-private-link-domains"
+     ],
+     "anchor": "id-1548236",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "Windows",
+     "platforms": [
+      "Windows"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "category": "Release Available: Client Connector 5.0.0.1057 for macOS",
+     "title": "Zscaler Client Connector 5.0.0.1057 Enhancements and Fixes",
+     "text": "Updates status messages and notifications in Zscaler Client Connector in the Modern UI to make them clearer and more actionable.\nFixes an issue where Zscaler Client Connector was not re-enabling Strict Enforcement after logging out of the app, requiring a device restart.\nFixes an issue where Zscaler Client Connector could become unresponsive and disconnect from Private Access when checking whether a device was domain-joined when route-based interception was enabled.\nFixes an issue where file uploads to Private Access applications might fail mid-transfer on slower networks.\nFixes an issue where retrieving the Digital Experience service status in the Zscaler Client Connector CLI returned an empty response instead of returning an OFF response when Digital Experience was turned off.\nFixes an issue where Zscaler Client Connector checked whether traffic matched a Private Access application before checking the VPN Gateway Bypass list when Transparent Proxy-based Interception was enabled.",
+     "links": [],
+     "anchor": "id-1548165",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "category": "Release Available: Client Connector 4.8.0.325 for macOS",
+     "title": "Zscaler Client Connector 4.8.0.325 Enhancements and Fixes",
+     "text": "Fixes an issue where Zscaler Client Connector could become unresponsive and disconnect from Private Access when checking whether a device was domain-joined when route-based interception was enabled.\nFixes an issue where retrieving the Digital Experience service status in the Zscaler Client Connector CLI returned an empty response instead of returning an OFF response when Digital Experience was turned off.\nFixes an issue where the reauthentication window was blank during Private Access reauthentication after the device woke up from sleep when authenticating using an embedded browser.\nFixes an issue where Zscaler Client Connector checked whether traffic matched a Private Access application before checking the VPN Gateway Bypass list when Transparent Proxy-based Interception was enabled.",
+     "links": [],
+     "anchor": "id-1548167",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "category": "Release Available: Client Connector 4.7.0.414 for macOS",
+     "title": "Zscaler Client Connector 4.7.0.414 Enhancements and Fixes",
+     "text": "Fixes an issue where Zscaler Client Connector could become unresponsive and disconnect from Private Access when checking whether a device was domain-joined when route-based interception was enabled.\nFixes an issue where retrieving the Digital Experience service status in the Zscaler Client Connector CLI returned an empty response instead of returning an OFF response when Digital Experience was turned off.\nFixes an issue where the reauthentication window was blank during Private Access reauthentication after the device woke up from sleep when authenticating using an embedded browser.\nFixes an issue where Zscaler Client Connector checked whether traffic matched a Private Access application before checking the VPN Gateway Bypass list when Transparent Proxy-based Interception was enabled.",
+     "links": [],
+     "anchor": "id-1548168",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "category": "Release Available: Client Connector 4.5.2.406 for macOS",
+     "title": "Zscaler Client Connector 4.5.2.406 Enhancements and Fixes",
+     "text": "Fixes an issue where Zscaler Client Connector could become unresponsive and disconnect from Private Access when checking whether a device was domain-joined when route-based interception was enabled.\nFixes an issue where retrieving the Digital Experience service status in the Zscaler Client Connector CLI returned an empty response instead of returning an OFF response when Digital Experience was turned off.\nFixes an issue where Zscaler Client Connector checked whether traffic matched a Private Access application before checking the VPN Gateway Bypass list when Transparent Proxy-based Interception was enabled.",
+     "links": [],
+     "anchor": "id-1548169",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    },
+    {
+     "date": "2026-12-21",
+     "category": "Release Available: Client Connector 4.10.0.86 for macOS",
+     "title": "Zscaler Client Connector 4.10.0.86 Enhancements and Fixes",
+     "text": "Fixes an issue where Zscaler Client Connector could become unresponsive and disconnect from Private Access when checking whether a device was domain-joined when route-based interception was enabled.\nFixes an issue where retrieving the Digital Experience service status in the Zscaler Client Connector CLI returned an empty response instead of returning an OFF response when Digital Experience was turned off.\nFixes an issue where the reauthentication window was blank during Private Access reauthentication after the device woke up from sleep when authenticating using an embedded browser.\nFixes an issue where Zscaler Client Connector checked whether traffic matched a Private Access application before checking the VPN Gateway Bypass list when Transparent Proxy-based Interception was enabled.",
+     "links": [],
+     "anchor": "id-1548166",
+     "page": "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+     "cloud": "macOS",
+     "platforms": [
+      "macOS"
+     ]
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zscaler-client-connector/client-connector-app-release-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/release-upgrade-summary-2026"
+   ]
+  },
+  "zia": {
+   "name": "Zscaler Internet Access（ZIA）",
+   "entries": [
+    {
+     "date": "2026-12-18",
+     "category": "Feature Available",
+     "title": "PQC Readiness Visibility in Shadow IT Report",
+     "text": "The Shadow IT Report shows the Post-Quantum Cryptography (PQC) readiness of each application under the PQC Ready column.\nTo learn more, see About the Shadow IT Report.",
+     "links": [
+      "https://help.zscaler.com/zia/about-shadow-it-report"
+     ],
+     "anchor": "id-1548261",
+     "page": "https://help.zscaler.com/zia/release-upgrade-summary-2026",
+     "cloud": "zscaler.net",
+     "platforms": []
+    }
+   ],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zia/release-upgrade-summary-2026"
+   ]
+  },
+  "zpa": {
+   "name": "Zscaler Private Access（ZPA）",
+   "entries": [],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zpa/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zpa/app-connector-release-summary-2026",
+    "https://help.zscaler.com/zpa/zpa-private-service-edge-release-summary-2026"
+   ]
+  },
+  "zdx": {
+   "name": "Zscaler Digital Experience（ZDX）",
+   "entries": [],
+   "errors": [],
+   "pages": [
+    "https://help.zscaler.com/zdx/release-upgrade-summary-2026",
+    "https://help.zscaler.com/zscaler-client-connector/zdx-module-release-summary-2026"
+   ]
+  }
+ }
+}
